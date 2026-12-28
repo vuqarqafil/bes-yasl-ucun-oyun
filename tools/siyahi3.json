@@ -683,5 +683,110 @@
 28,
 "bd3",
 "Gəl, hədiyyələri açaq!"
+],
+"509": [
+29,
+"les",
+"Dərs vaxtıdır! Gəl, oyun klubuna gedək!"
+],
+"510": [
+29,
+"les1",
+"Gəl, dərsə başlayaq!"
+],
+"511": [
+29,
+"les2",
+"Dərs bitdi! Sən çox ağıllısan, Ravin!"
+],
+"512": [
+29,
+"think",
+"Gəl, düşünək! Birini seç!"
+],
+"513": [
+29,
+"q_find",
+"Bu hərfi tap!"
+],
+"514": [
+29,
+"q_odd",
+"Hansı artıqdır? Onu tap!"
+],
+"515": [
+29,
+"q_pat",
+"Sonra nə gəlir?"
+],
+"516": [
+29,
+"q_more",
+"Harada çoxdur?"
+],
+"517": [
+29,
+"q_less",
+"Harada azdır?"
+],
+"518": [
+29,
+"q_miss",
+"Hansı rəqəm çatmır?"
+],
+"519": [
+29,
+"q_size",
+"Kiçikdən böyüyə düz!"
+],
+"520": [
+29,
+"minus",
+"Çıxaq!"
+],
+"521": [
+29,
+"q_rest",
+"Neçə dənə qaldı?"
+],
+"522": [
+29,
+"q_left",
+"Soldakına toxun!"
+],
+"523": [
+29,
+"q_right",
+"Sağdakına toxun!"
+],
+"524": [
+29,
+"sh_circle",
+"Dairəni tap!"
+],
+"525": [
+29,
+"sh_square",
+"Kvadratı tap!"
+],
+"526": [
+29,
+"sh_tri",
+"Üçbucağı tap!"
+],
+"527": [
+29,
+"sh_rect",
+"Düzbucaqlını tap!"
+],
+"528": [
+29,
+"sh_star",
+"Ulduzu tap!"
+],
+"529": [
+29,
+"sh_heart",
+"Ürəyi tap!"
 ]
 }

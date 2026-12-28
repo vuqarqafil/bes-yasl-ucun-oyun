@@ -101,3 +101,7 @@ P11={"ny0":"Yeni iliniz mübarək, Ravin!","ny1":"Gəl, yolkanı bəzəyək!","n
 "nv0":"Novruz bayramın mübarək, Ravin!","nv1":"Gəl, səməni sulayaq!","nv2":"Səməni göyərdi! Ona qırmızı lent bağladıq!","nv3":"Tonqalın üstündən tullanaq! Amma yalnız böyüklərin yanında!","nv4":"Gəl, yumurta boyayaq!","nv5":"Kosa sənə bayram payı gətirib! Gəl, açaq!","nv6":"Nə gözəl yumurta oldu! Afərin, Ravin!",
 "bd0":"Ad günün mübarək, Ravin!","bd_a":"Bu gün Aylinin ad günüdür!","bd_u":"Bu gün Uğurun ad günüdür!","bd1":"Gəl, torta şam düzək!","bd2":"İndi şamları söndür!","bd3":"Gəl, hədiyyələri açaq!"}
 P.update(P11)
+# 13.0: məktəbə hazırlıq
+P12={"les":"Dərs vaxtıdır! Gəl, oyun klubuna gedək!","les1":"Gəl, dərsə başlayaq!","les2":"Dərs bitdi! Sən çox ağıllısan, Ravin!","think":"Gəl, düşünək! Birini seç!","q_find":"Bu hərfi tap!","q_odd":"Hansı artıqdır? Onu tap!","q_pat":"Sonra nə gəlir?","q_more":"Harada çoxdur?","q_less":"Harada azdır?","q_miss":"Hansı rəqəm çatmır?","q_size":"Kiçikdən böyüyə düz!","minus":"Çıxaq!","q_rest":"Neçə dənə qaldı?","q_left":"Soldakına toxun!","q_right":"Sağdakına toxun!",
+"sh_circle":"Dairəni tap!","sh_square":"Kvadratı tap!","sh_tri":"Üçbucağı tap!","sh_rect":"Düzbucaqlını tap!","sh_star":"Ulduzu tap!","sh_heart":"Ürəyi tap!"}
+P.update(P12)
