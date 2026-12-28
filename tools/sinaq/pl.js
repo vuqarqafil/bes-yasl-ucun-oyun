@@ -1,0 +1,20 @@
+// pl.js ad tapşırıq... — hər tapşırığı ekrana həqiqi toxunuşla oynayır
+const {chromium}=require('playwright');const [,,name,...ms]=process.argv;(async()=>{const b=await chromium.launch({args:['--use-gl=angle','--use-angle=swiftshader','--enable-unsafe-swiftshader','--autoplay-policy=no-user-gesture-required']});const p=await b.newPage({viewport:{width:640,height:360}});const errs=new Set();
+p.on('console',m=>/^audio /.test(m.text())&&errs.add(m.text()));p.on('pageerror',e=>errs.add(e.message+(e.stack||'').slice(0,200)));await p.goto('http://localhost:8123/?q=low');await p.waitForFunction(()=>window.G,null,{timeout:60000});
+await p.evaluate(()=>{G.noq=1;G.sub=5;G.A.fast=4;G.R.shadowMap.enabled=false;G.R.setPixelRatio(.5);G.setMi(1)});await p.click('#start',{force:true});await p.waitForFunction(()=>G.pl.act===''&&G.mis,null,{timeout:60000});
+const tap=async q=>{await p.mouse.click(q.x,q.y)};
+for(const id of ms){const st0=await p.evaluate(id=>{G.next=()=>{};if(id==='gift'){return 0}const[a,k]=id.split(':');G.go(a,k);return G.S.stars},id);let ok=0,shot=0;const t0=Date.now();while(Date.now()-t0<45000){
+ const r=await p.evaluate(st0=>{const V=(p,h=0)=>{const s=G.scr({x:p.x,y:p.y+h,z:p.z,isVector3:true});return s};const m=G.mis;if(G.S.stars>st0||(!m&&!G.gift))return{done:1};const T=t=>{const s=V(t,.5);return s.b||s.x<20||s.y<20||s.x>620||s.y>340||(s.x>540&&s.y<150)||(s.x<230&&s.y<125)?{far:[t.x,t.z]}:{q:s}};
+  if(m.id==='feed'){const h=document.querySelector('#foods.on');if(h){const F=G.FOOD;if(!window.wr){window.wr=1;return{sel:'#foods button:not([data-f='+F[m.k]+'])'}}return{sel:'#foods [data-f='+F[m.k]+']'}}const a=G.zoo.find(a=>a.k===m.k);return a.hold?{}:T(a.p)}
+  if(m.id==='balloons'){const x=m.bs.filter(b=>b.k===m.c).map(b=>V(b.position)).find(s=>s.y>30&&s.y<330&&s.x>20&&s.x<530);return x?{q:x}:{}}
+  if(G.clubOpen())return document.querySelector('.pot canvas')?{stir:1}:{done:1};if(document.querySelector('#fade.on'))return{};
+  if((m.id==='wash'||m.id==='shear')&&G.camF)return{rub:V(G.zoo.find(a=>a.k===(m.id==='wash'?'dog':'sheep')).p,.8)};if(m.id==='milk'&&G.camF)return{q:V(G.zoo[0].p,.8)};if(m.id==='fish'&&G.camF){const f=m.items()[0];return f?{q:V(f.p,f.h)}:{}}
+  if(m.id==='honey'||m.id==='fence'||m.id==='wood'||m.id==='apples'){if(G.pl.to||G.pl.act)return{};const h=G.here(),l=m.items().sort((a,b)=>Math.hypot(a.p.x-h.x,a.p.z-h.z)-Math.hypot(b.p.x-h.x,b.p.z-h.z))[0];if(l)return T({x:l.p.x,y:l.h-.5,z:l.p.z})}
+  if(m.id==='hide'){const a=G.zoo.find(a=>a.k==='lamb');return T(a.p)}
+  if(m.id==='night'){const a=m.zs.find(a=>!a.sleep);return a?(a.going?{}:T(a.p)):{}}
+  if(G.pl.to&&!G.driving)return{};const t=G.goal();return t?(m.id==='fish'&&!m.done?T({x:17,y:0,z:8}):m.id==='wood'&&t===G.folk[1].p?T({x:t.x,y:1.4,z:t.z}):T(t)):{}},st0);
+ if(r.done){ok=1;break}if(shot===0||(shot===1&&(r.sel||r.rub||Date.now()-t0>6000))){await p.screenshot({path:`/opt/tts/p_${name}_${id.replace(':','')}${shot++}.png`,timeout:60000})}
+ if(r.stir){const c=await p.locator('.pot canvas').boundingBox(),X=c.x+c.width/2,Y=c.y+c.height/2;await p.mouse.move(X+80,Y);await p.mouse.down();for(let i=0;i<120;i++)await p.mouse.move(X+Math.cos(i*.4)*80,Y+Math.sin(i*.4)*80);await p.mouse.up()}else if(r.sel)await p.locator(r.sel).first().click({force:true,timeout:3000}).catch(()=>{});else if(r.rub){await p.mouse.move(r.rub.x-40,r.rub.y);await p.mouse.down();for(let i=0;i<14;i++)await p.mouse.move(r.rub.x+(i%2?45:-45),r.rub.y+i*3-20);await p.mouse.up()}else if(r.q)await tap(r.q);else if(r.far)await p.evaluate(f=>{const d=document.getElementById('finger');if(d.style.display==='block')d.click();else G.pl.to={x:f[0],z:f[1]+3}},r.far);
+ await p.waitForTimeout(250)}
+ console.log(name,id,ok?'OK':'FAIL',((Date.now()-t0)/1000).toFixed(0)+'s',ok?'':await p.evaluate(()=>JSON.stringify({m:G.mis&&G.mis.id,pos:G.pos,to:G.pl.to,act:G.pl.act,plots:G.plots.map(p=>[p.s,p.busy])})));await p.waitForTimeout(300)}
+console.log(name,'errors',[...errs],'tri',await p.evaluate(()=>G.R.info.render.triangles));await b.close()})()

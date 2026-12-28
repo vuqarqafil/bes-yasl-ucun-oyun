@@ -1,0 +1,17 @@
+# imza açarı və şifrələr: heç vaxt repozitoriyaya düşməsin
+*.keystore
+*.jks
+*.pem
+*.key
+imza.properties
+local.properties
+.env*
+# yığım nəticələri və paketlər
+*.apk
+*.aab
+build/
+.gradle/
+node_modules/
+game/www/game.js
+__pycache__/
+art/m/

@@ -1,0 +1,9 @@
+const {chromium}=require('playwright');(async()=>{const b=await chromium.launch({args:['--use-gl=angle','--use-angle=swiftshader','--enable-unsafe-swiftshader','--autoplay-policy=no-user-gesture-required']});const p=await b.newPage({viewport:{width:1000,height:562}});const E=[];p.on('pageerror',e=>E.push(e.message+e.stack));
+await p.addInitScript(()=>{window.App={exit(){window.exited=1}};localStorage.ravin||(localStorage.ravin=JSON.stringify({stars:23,un:4,hat:'cap',hats:['straw','cap'],pets:['horse','cat'],tr:'#3f8fd6',ducks:1,mi:6}))});
+await p.goto('http://localhost:8123/?q=low');await p.waitForFunction(()=>window.G,null,{timeout:45000});await p.evaluate(()=>{G.noq=1;G.sub=5;G.A.fast=4;G.R.setPixelRatio(.5)});await p.click('#start',{force:true});await p.waitForFunction(()=>G.mis,null,{timeout:45000});
+console.log('save',await p.evaluate(()=>[G.S.stars,G.S.hat,G.S.pets,G.zoo.length,new Set(G.zoo.map(a=>a.k)).size]));
+await p.click('#set',{force:true});await p.waitForTimeout(400);await p.click('.xx',{force:true});await p.waitForTimeout(300);await p.screenshot({path:'/opt/tts/s_ask.png'});await p.click('#no',{force:true});console.log('davam',await p.evaluate(()=>[document.querySelectorAll('.exi').length,window.exited]));
+await p.evaluate(()=>onBack());console.log('geri',await p.evaluate(()=>document.querySelectorAll('.exi').length));await p.click('#yes',{force:true});await p.waitForTimeout(3000);console.log('cixis',await p.evaluate(()=>window.exited),E);
+// ferma→ev uzun yol: divara ilişmə
+await p.evaluate(()=>onBack());for(const[a,z,x2,z2]of[[80,-15,-20,24],[54,-24,0,64],[-24,-14,24,72],[40,5,-80,3],[0,70,-20,24],[-76,-9,14,72]]){const r=await p.evaluate(async([a,z,x,y])=>{G.pos.set(a,0,z);let ok=0;G.goTo(x,y,1.4,()=>ok=1);for(let i=0;i<4000&&!ok;i++)G.step(.05);return[ok,G.pos.x.toFixed(1),G.pos.z.toFixed(1)]},[a,z,x2,z2]);console.log('yol',a,z,'->',x2,z2,r)}
+await b.close()})()

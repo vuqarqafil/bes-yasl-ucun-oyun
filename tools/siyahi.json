@@ -1,0 +1,1357 @@
+{
+"1": [
+1,
+"n1",
+"Bir!"
+],
+"2": [
+1,
+"n2",
+"İki!"
+],
+"3": [
+1,
+"n3",
+"Üç!"
+],
+"4": [
+1,
+"n4",
+"Dörd!"
+],
+"5": [
+1,
+"n5",
+"Beş!"
+],
+"6": [
+1,
+"n6",
+"Altı!"
+],
+"7": [
+1,
+"n7",
+"Yeddi!"
+],
+"8": [
+1,
+"n8",
+"Səkkiz!"
+],
+"9": [
+1,
+"n9",
+"Doqquz!"
+],
+"10": [
+1,
+"n10",
+"On!"
+],
+"11": [
+1,
+"n11",
+"On bir!"
+],
+"12": [
+1,
+"n12",
+"On iki!"
+],
+"13": [
+1,
+"n13",
+"On üç!"
+],
+"14": [
+1,
+"n14",
+"On dörd!"
+],
+"15": [
+1,
+"n15",
+"On beş!"
+],
+"16": [
+1,
+"n16",
+"On altı!"
+],
+"17": [
+1,
+"n17",
+"On yeddi!"
+],
+"18": [
+1,
+"n18",
+"On səkkiz!"
+],
+"19": [
+1,
+"n19",
+"On doqquz!"
+],
+"20": [
+1,
+"n20",
+"İyirmi!"
+],
+"21": [
+2,
+"p1",
+"Afərin, Ravin!"
+],
+"22": [
+2,
+"p2",
+"Çox yaxşı!"
+],
+"23": [
+2,
+"p3",
+"Əla oldu, Ravin!"
+],
+"24": [
+2,
+"p4",
+"Sən əsl fermersən!"
+],
+"25": [
+2,
+"p5",
+"Sən çox ağıllısan, Ravin!"
+],
+"26": [
+2,
+"p6",
+"Bravo, Ravin!"
+],
+"27": [
+2,
+"p7",
+"Yaşa, Ravin!"
+],
+"28": [
+2,
+"p8",
+"Halal olsun!"
+],
+"29": [
+2,
+"right",
+"Düzdür!"
+],
+"30": [
+2,
+"retry",
+"Bir də yoxla!"
+],
+"31": [
+2,
+"hello",
+"Salam, Ravin! Fermana xoş gəldin!"
+],
+"32": [
+2,
+"bye",
+"Sağ ol, Ravin! Yenə gəl!"
+],
+"33": [
+2,
+"exit",
+"Oyundan çıxmaq istəyirsən?"
+],
+"34": [
+2,
+"morning",
+"Sabahın xeyir, Ravin!"
+],
+"35": [
+2,
+"sleep",
+"Gecəniz xeyrə qalsın. Şirin yuxular!"
+],
+"36": [
+2,
+"soon",
+"Ravin, az qaldı! Sonra dincələcəyik!"
+],
+"37": [
+2,
+"rest",
+"Ravin, indi dincələk! Sonra yenə oynayarıq!"
+],
+"38": [
+2,
+"tap",
+"Hara getmək istəyirsən, ora toxun!"
+],
+"39": [
+2,
+"gift",
+"Ravin, sən hədiyyə qazandın! Qutunu aç!"
+],
+"40": [
+3,
+"mom1",
+"Ravin, xoş gəldin, mənim balam!"
+],
+"41": [
+3,
+"mom2",
+"Sağ ol, Ravin! Sən mənim köməkçimsən!"
+],
+"42": [
+3,
+"mom3",
+"Nuş olsun, balam!"
+],
+"43": [
+3,
+"dad1",
+"Salam, oğlum! Necəsən?"
+],
+"44": [
+3,
+"dad2",
+"Sağ ol, oğlum! Sən əsl fermersən!"
+],
+"45": [
+4,
+"water",
+"İndi isə sulayaq!"
+],
+"46": [
+4,
+"harvest",
+"Bax, böyüdülər! Gəl, yığaq!"
+],
+"47": [
+4,
+"wash",
+"Küçük palçığa bulaşıb! Gəl, onu çimdirək!"
+],
+"48": [
+4,
+"wash2",
+"Barmağınla küçüyü yu!"
+],
+"49": [
+4,
+"washed",
+"Küçük tərtəmiz oldu! Afərin, Ravin!"
+],
+"50": [
+4,
+"hide",
+"Quzu gizlənib! Gəl, onu tapaq!"
+],
+"51": [
+4,
+"found",
+"Quzunu tapdın! Afərin, Ravin!"
+],
+"52": [
+4,
+"drive",
+"Ravin, gəl traktora minək!"
+],
+"53": [
+4,
+"drive2",
+"Yoldakı bütün ulduzları yığ!"
+],
+"54": [
+4,
+"night",
+"Gecə oldu. Gəl, heyvanları yatızdıraq!"
+],
+"55": [
+4,
+"rain",
+"Bax, yağış yağır!"
+],
+"56": [
+4,
+"rainbow",
+"Bax, göy qurşağı çıxdı!"
+],
+"57": [
+4,
+"milk",
+"Gəl, inəyi sağaq!"
+],
+"58": [
+4,
+"milk2",
+"İnəyin altına toxun, süd gəlsin!"
+],
+"59": [
+4,
+"milk3",
+"Vedrə doldu! Afərin, Ravin!"
+],
+"60": [
+4,
+"stir",
+"Barmağınla südü qarışdır!"
+],
+"61": [
+4,
+"shear",
+"Gəl, qoyunun yununu qırxaq!"
+],
+"62": [
+4,
+"shear2",
+"Barmağınla qoyunun yununu qırx!"
+],
+"63": [
+4,
+"shear3",
+"Qoyun yüngülləşdi! Afərin, Ravin!"
+],
+"64": [
+4,
+"apples",
+"Gəl, alma yığaq!"
+],
+"65": [
+4,
+"fish",
+"Gəl, balıq tutaq!"
+],
+"66": [
+4,
+"fish2",
+"Balıq gələndə, ona toxun!"
+],
+"67": [
+4,
+"chicks",
+"Cücələr azıb! Onları anasının yanına apar!"
+],
+"68": [
+4,
+"chicks2",
+"Cücələr analarını tapdı!"
+],
+"69": [
+4,
+"honey",
+"Gəl, arıların balını yığaq!"
+],
+"70": [
+4,
+"fence",
+"Çəpər sınıb! Gəl, onu düzəldək!"
+],
+"71": [
+4,
+"wood",
+"Atana odun yığaq!"
+],
+"72": [
+4,
+"hay",
+"Traktorla ot yığaq!"
+],
+"73": [
+4,
+"home",
+"Anan səni gözləyir. Gəl, evə gedək!"
+],
+"74": [
+4,
+"forest",
+"Gəl, meşədəki dostlarımızı tapaq!"
+],
+"75": [
+4,
+"eat",
+"Gəl, yemək yeyək!"
+],
+"76": [
+4,
+"ride",
+"Gəl, at minək! Atın üstünə toxun!"
+],
+"77": [
+4,
+"ride2",
+"Atla çap, ulduzları yığ!"
+],
+"78": [
+4,
+"ride3",
+"Afərin, Ravin! Sən yaxşı at sürürsən!"
+],
+"79": [
+4,
+"nest",
+"Yuvada yumurta var! Gəl, baxaq!"
+],
+"80": [
+4,
+"nest2",
+"Yumurtaya toxun! İçində cücə var!"
+],
+"81": [
+4,
+"hatch",
+"Bax, yumurtadan cücə çıxdı!"
+],
+"82": [
+4,
+"baby",
+"Sənin cücən acıb. Ona buğda ver!"
+],
+"83": [
+4,
+"grow1",
+"Bax, sənin cücən böyüyür!"
+],
+"84": [
+4,
+"grow2",
+"Bax, sənin cücən böyüdü! İndi o, toyuqdur!"
+],
+"85": [
+4,
+"grow3",
+"Bax, sənin cücən böyüdü! İndi o, xoruzdur!"
+],
+"86": [
+4,
+"full",
+"Sənin cücən toxdur. Sabah yenə gəl!"
+],
+"87": [
+5,
+"eggs_3",
+"Ravin, üç dənə yumurta yığ!"
+],
+"88": [
+5,
+"eggs_4",
+"Ravin, dörd dənə yumurta yığ!"
+],
+"89": [
+5,
+"eggs_5",
+"Ravin, beş dənə yumurta yığ!"
+],
+"90": [
+5,
+"eggs_6",
+"Ravin, altı dənə yumurta yığ!"
+],
+"91": [
+5,
+"eggs_7",
+"Ravin, yeddi dənə yumurta yığ!"
+],
+"92": [
+5,
+"eggs_8",
+"Ravin, səkkiz dənə yumurta yığ!"
+],
+"93": [
+5,
+"eggs_9",
+"Ravin, doqquz dənə yumurta yığ!"
+],
+"94": [
+5,
+"eggs_10",
+"Ravin, on dənə yumurta yığ!"
+],
+"95": [
+5,
+"plant_carrot",
+"Gəl, kök əkək!"
+],
+"96": [
+5,
+"plant_tomato",
+"Gəl, pomidor əkək!"
+],
+"97": [
+5,
+"plant_corn",
+"Gəl, qarğıdalı əkək!"
+],
+"98": [
+5,
+"plant_pumpkin",
+"Gəl, balqabaq əkək!"
+],
+"99": [
+5,
+"bal_red",
+"Qırmızı şarları partlat!"
+],
+"100": [
+5,
+"bal_yellow",
+"Sarı şarları partlat!"
+],
+"101": [
+5,
+"bal_green",
+"Yaşıl şarları partlat!"
+],
+"102": [
+5,
+"bal_blue",
+"Mavi şarları partlat!"
+],
+"103": [
+5,
+"bal_orange",
+"Narıncı şarları partlat!"
+],
+"104": [
+5,
+"bal_purple",
+"Bənövşəyi şarları partlat!"
+],
+"105": [
+5,
+"u_cat",
+"Fermaya yeni dost gəldi. Pişik!"
+],
+"106": [
+5,
+"u_horse",
+"Fermaya yeni dost gəldi. At!"
+],
+"107": [
+5,
+"u_hat",
+"Sənin yeni papağın var!"
+],
+"108": [
+5,
+"u_tractor",
+"Traktorun rəngi dəyişdi!"
+],
+"109": [
+5,
+"u_ducks",
+"Ördəyin balaları gəldi!"
+],
+"110": [
+5,
+"u_fire",
+"Bax, nə gözəl atəşfəşanlıqdır!"
+],
+"111": [
+5,
+"dairy_cheese",
+"Gəl, süddən pendir düzəldək!"
+],
+"112": [
+5,
+"dairy_butter",
+"Gəl, süddən kərə yağı düzəldək!"
+],
+"113": [
+5,
+"dairy_yogurt",
+"Gəl, süddən qatıq düzəldək!"
+],
+"114": [
+5,
+"dairy_ice",
+"Gəl, süddən dondurma düzəldək!"
+],
+"115": [
+5,
+"made_cheese",
+"Pendir hazırdır!"
+],
+"116": [
+5,
+"made_butter",
+"Kərə yağı hazırdır!"
+],
+"117": [
+5,
+"made_yogurt",
+"Qatıq hazırdır!"
+],
+"118": [
+5,
+"made_ice",
+"Dondurma hazırdır!"
+],
+"119": [
+6,
+"ask_cow",
+"İnək acıb. İnəyə nə verək?"
+],
+"120": [
+6,
+"ask_sheep",
+"Qoyun acıb. Qoyuna nə verək?"
+],
+"121": [
+6,
+"ask_chicken",
+"Toyuq acıb. Toyuğa nə verək?"
+],
+"122": [
+6,
+"ask_duck",
+"Ördək acıb. Ördəyə nə verək?"
+],
+"123": [
+6,
+"ask_rabbit",
+"Dovşan acıb. Dovşana nə verək?"
+],
+"124": [
+6,
+"ask_dog",
+"Küçük acıb. Küçüyə nə verək?"
+],
+"125": [
+6,
+"ask_cat",
+"Pişik acıb. Pişiyə nə verək?"
+],
+"126": [
+6,
+"ask_horse",
+"At acıb. Ata nə verək?"
+],
+"127": [
+6,
+"ask_goat",
+"Keçi acıb. Keçiyə nə verək?"
+],
+"128": [
+6,
+"ask_calf",
+"Buzov acıb. Buzova nə verək?"
+],
+"129": [
+6,
+"ask_donkey",
+"Uzunqulaq acıb. Uzunqulağa nə verək?"
+],
+"130": [
+6,
+"ask_camel",
+"Dəvə acıb. Dəvəyə nə verək?"
+],
+"131": [
+6,
+"ask_goose",
+"Qaz acıb. Qaza nə verək?"
+],
+"132": [
+6,
+"ask_turkey",
+"Hinduşka acıb. Hinduşkaya nə verək?"
+],
+"133": [
+6,
+"ask_rooster",
+"Xoruz acıb. Xoruza nə verək?"
+],
+"134": [
+6,
+"ask_buffalo",
+"Camış acıb. Camışa nə verək?"
+],
+"135": [
+6,
+"ask_peacock",
+"Tovuz quşu acıb. Tovuz quşuna nə verək?"
+],
+"136": [
+6,
+"ask_hedgehog",
+"Kirpi acıb. Kirpiyə nə verək?"
+],
+"137": [
+6,
+"ask_squirrel",
+"Sincab acıb. Sincaba nə verək?"
+],
+"138": [
+6,
+"ask_fox",
+"Tülkü acıb. Tülküyə nə verək?"
+],
+"139": [
+6,
+"ask_bear",
+"Ayı acıb. Ayıya nə verək?"
+],
+"140": [
+6,
+"ask_turtle",
+"Tısbağa acıb. Tısbağaya nə verək?"
+],
+"141": [
+7,
+"yes_cow",
+"Afərin, Ravin! İnək ot yeyir!"
+],
+"142": [
+7,
+"yes_sheep",
+"Afərin, Ravin! Qoyun kələm yeyir!"
+],
+"143": [
+7,
+"yes_chicken",
+"Afərin, Ravin! Toyuq qarğıdalı yeyir!"
+],
+"144": [
+7,
+"yes_duck",
+"Afərin, Ravin! Ördək noxud yeyir!"
+],
+"145": [
+7,
+"yes_rabbit",
+"Afərin, Ravin! Dovşan kök yeyir!"
+],
+"146": [
+7,
+"yes_dog",
+"Afərin, Ravin! Küçük sümük yeyir!"
+],
+"147": [
+7,
+"yes_cat",
+"Afərin, Ravin! Pişik balıq yeyir!"
+],
+"148": [
+7,
+"yes_horse",
+"Afərin, Ravin! At alma yeyir!"
+],
+"149": [
+7,
+"yes_goat",
+"Afərin, Ravin! Keçi yarpaq yeyir!"
+],
+"150": [
+7,
+"yes_calf",
+"Afərin, Ravin! Buzov süd içir!"
+],
+"151": [
+7,
+"yes_donkey",
+"Afərin, Ravin! Uzunqulaq kök yeyir!"
+],
+"152": [
+7,
+"yes_camel",
+"Afərin, Ravin! Dəvə ot yeyir!"
+],
+"153": [
+7,
+"yes_goose",
+"Afərin, Ravin! Qaz qarğıdalı yeyir!"
+],
+"154": [
+7,
+"yes_turkey",
+"Afərin, Ravin! Hinduşka buğda yeyir!"
+],
+"155": [
+7,
+"yes_rooster",
+"Afərin, Ravin! Xoruz buğda yeyir!"
+],
+"156": [
+7,
+"yes_buffalo",
+"Afərin, Ravin! Camış ot yeyir!"
+],
+"157": [
+7,
+"yes_peacock",
+"Afərin, Ravin! Tovuz quşu buğda yeyir!"
+],
+"158": [
+7,
+"yes_hedgehog",
+"Afərin, Ravin! Kirpi göbələk yeyir!"
+],
+"159": [
+7,
+"yes_squirrel",
+"Afərin, Ravin! Sincab şabalıd yeyir!"
+],
+"160": [
+7,
+"yes_fox",
+"Afərin, Ravin! Tülkü balıq yeyir!"
+],
+"161": [
+7,
+"yes_bear",
+"Afərin, Ravin! Ayı bal yeyir!"
+],
+"162": [
+7,
+"yes_turtle",
+"Afərin, Ravin! Tısbağa kələm yeyir!"
+],
+"163": [
+8,
+"no_grass",
+"Yox, bu otdur! Bir də yoxla!"
+],
+"164": [
+8,
+"no_cabbage",
+"Yox, bu kələmdir! Bir də yoxla!"
+],
+"165": [
+8,
+"no_corn",
+"Yox, bu qarğıdalıdır! Bir də yoxla!"
+],
+"166": [
+8,
+"no_carrot",
+"Yox, bu kökdür! Bir də yoxla!"
+],
+"167": [
+8,
+"no_bone",
+"Yox, bu sümükdür! Bir də yoxla!"
+],
+"168": [
+8,
+"no_fish",
+"Yox, bu balıqdır! Bir də yoxla!"
+],
+"169": [
+8,
+"no_shoe",
+"Yox, bu ayaqqabıdır! Bir də yoxla!"
+],
+"170": [
+8,
+"no_ball",
+"Yox, bu topdur! Bir də yoxla!"
+],
+"171": [
+8,
+"no_ice",
+"Yox, bu dondurmadır! Bir də yoxla!"
+],
+"172": [
+9,
+"name_cow",
+"Bu, inəkdir!"
+],
+"173": [
+9,
+"name_sheep",
+"Bu, qoyundur!"
+],
+"174": [
+9,
+"name_chicken",
+"Bu, toyuqdur!"
+],
+"175": [
+9,
+"name_duck",
+"Bu, ördəkdir!"
+],
+"176": [
+9,
+"name_rabbit",
+"Bu, dovşandır!"
+],
+"177": [
+9,
+"name_dog",
+"Bu, küçükdür!"
+],
+"178": [
+9,
+"name_cat",
+"Bu, pişikdir!"
+],
+"179": [
+9,
+"name_horse",
+"Bu, atdır!"
+],
+"180": [
+9,
+"name_lamb",
+"Bu, balaca quzudur!"
+],
+"181": [
+9,
+"name_goat",
+"Bu, keçidir!"
+],
+"182": [
+9,
+"name_calf",
+"Bu, buzovdur!"
+],
+"183": [
+9,
+"name_donkey",
+"Bu, uzunqulaqdır!"
+],
+"184": [
+9,
+"name_camel",
+"Bu, dəvədir!"
+],
+"185": [
+9,
+"name_goose",
+"Bu, qazdır!"
+],
+"186": [
+9,
+"name_turkey",
+"Bu, hinduşkadır!"
+],
+"187": [
+9,
+"name_rooster",
+"Bu, xoruzdur!"
+],
+"188": [
+9,
+"name_buffalo",
+"Bu, camışdır!"
+],
+"189": [
+9,
+"name_peacock",
+"Bu, tovuz quşudur!"
+],
+"190": [
+9,
+"name_hedgehog",
+"Bu, kirpidir!"
+],
+"191": [
+9,
+"name_squirrel",
+"Bu, sincabdır!"
+],
+"192": [
+9,
+"name_fox",
+"Bu, tülküdür!"
+],
+"193": [
+9,
+"name_bear",
+"Bu, ayıdır!"
+],
+"194": [
+9,
+"name_turtle",
+"Bu, tısbağadır!"
+],
+"195": [
+9,
+"name_foal",
+"Bu, balaca atdır. Dayça!"
+],
+"196": [
+9,
+"name_kid",
+"Bu, keçinin balasıdır. Çəpiş!"
+],
+"197": [
+9,
+"name_chick",
+"Bu, cücədir!"
+],
+"198": [
+9,
+"name_frog",
+"Bu, qurbağadır!"
+],
+"199": [
+10,
+"go_club",
+"Gəl, oyun klubuna gedək!"
+],
+"200": [
+10,
+"club",
+"Oyun klubuna xoş gəldin!"
+],
+"201": [
+10,
+"club2",
+"Hansı oyunu oynayaq?"
+],
+"202": [
+10,
+"q_sound",
+"Bu, kimin səsidir?"
+],
+"203": [
+10,
+"q_mem",
+"Eyni şəkilləri tap!"
+],
+"204": [
+10,
+"q_shadow",
+"Bu, kimin kölgəsidir?"
+],
+"205": [
+10,
+"q_count",
+"Say görək, neçə dənədir?"
+],
+"206": [
+10,
+"q_trace",
+"Bu hərfi barmağınla yaz!"
+],
+"207": [
+10,
+"q_letters",
+"Hərflərə toxun və qulaq as!"
+],
+"208": [
+10,
+"q_nums",
+"Rəqəmlərə toxun!"
+],
+"209": [
+11,
+"hf_0",
+"Bu, A hərfidir. Alma!"
+],
+"210": [
+11,
+"hf_1",
+"Bu, Be hərfidir. Balıq!"
+],
+"211": [
+11,
+"hf_2",
+"Bu, Ce hərfidir. Cücə!"
+],
+"212": [
+11,
+"hf_3",
+"Bu, Çe hərfidir. Çətir!"
+],
+"213": [
+11,
+"hf_4",
+"Bu, De hərfidir. Dəvə!"
+],
+"214": [
+11,
+"hf_5",
+"Bu, E hərfidir. Ev!"
+],
+"215": [
+11,
+"hf_6",
+"Bu, Ə hərfidir. Əl!"
+],
+"216": [
+11,
+"hf_7",
+"Bu, Fe hərfidir. Fil!"
+],
+"217": [
+11,
+"hf_8",
+"Bu, Ge hərfidir. Gül!"
+],
+"218": [
+11,
+"hf_9",
+"Bu, Ğe hərfidir. Dağ sözündə!"
+],
+"219": [
+11,
+"hf_10",
+"Bu, He hərfidir. Hədiyyə!"
+],
+"220": [
+11,
+"hf_11",
+"Bu, Xe hərfidir. Xoruz!"
+],
+"221": [
+11,
+"hf_12",
+"Bu, I hərfidir. Işıq!"
+],
+"222": [
+11,
+"hf_13",
+"Bu, İ hərfidir. İnək!"
+],
+"223": [
+11,
+"hf_14",
+"Bu, Je hərfidir. Jaket!"
+],
+"224": [
+11,
+"hf_15",
+"Bu, Ke hərfidir. Kəpənək!"
+],
+"225": [
+11,
+"hf_16",
+"Bu, Qe hərfidir. Qarpız!"
+],
+"226": [
+11,
+"hf_17",
+"Bu, Le hərfidir. Limon!"
+],
+"227": [
+11,
+"hf_18",
+"Bu, Me hərfidir. Maşın!"
+],
+"228": [
+11,
+"hf_19",
+"Bu, Ne hərfidir. Nərdivan!"
+],
+"229": [
+11,
+"hf_20",
+"Bu, O hərfidir. Oyuncaq!"
+],
+"230": [
+11,
+"hf_21",
+"Bu, Ö hərfidir. Ördək!"
+],
+"231": [
+11,
+"hf_22",
+"Bu, Pe hərfidir. Pişik!"
+],
+"232": [
+11,
+"hf_23",
+"Bu, Re hərfidir. Raket!"
+],
+"233": [
+11,
+"hf_24",
+"Bu, Se hərfidir. Saat!"
+],
+"234": [
+11,
+"hf_25",
+"Bu, Şe hərfidir. Şar!"
+],
+"235": [
+11,
+"hf_26",
+"Bu, Te hərfidir. Top!"
+],
+"236": [
+11,
+"hf_27",
+"Bu, U hərfidir. Ulduz!"
+],
+"237": [
+11,
+"hf_28",
+"Bu, Ü hərfidir. Üzüm!"
+],
+"238": [
+11,
+"hf_29",
+"Bu, Ve hərfidir. Velosiped!"
+],
+"239": [
+11,
+"hf_30",
+"Bu, Ye hərfidir. Yumurta!"
+],
+"240": [
+11,
+"hf_31",
+"Bu, Ze hərfidir. Zürafə!"
+],
+"241": [
+12,
+"hq_0",
+"Alma hansı hərflə başlayır?"
+],
+"242": [
+12,
+"hq_1",
+"Balıq hansı hərflə başlayır?"
+],
+"243": [
+12,
+"hq_2",
+"Cücə hansı hərflə başlayır?"
+],
+"244": [
+12,
+"hq_3",
+"Çətir hansı hərflə başlayır?"
+],
+"245": [
+12,
+"hq_4",
+"Dəvə hansı hərflə başlayır?"
+],
+"246": [
+12,
+"hq_5",
+"Ev hansı hərflə başlayır?"
+],
+"247": [
+12,
+"hq_6",
+"Əl hansı hərflə başlayır?"
+],
+"248": [
+12,
+"hq_7",
+"Fil hansı hərflə başlayır?"
+],
+"249": [
+12,
+"hq_8",
+"Gül hansı hərflə başlayır?"
+],
+"250": [
+12,
+"hq_10",
+"Hədiyyə hansı hərflə başlayır?"
+],
+"251": [
+12,
+"hq_11",
+"Xoruz hansı hərflə başlayır?"
+],
+"252": [
+12,
+"hq_12",
+"Işıq hansı hərflə başlayır?"
+],
+"253": [
+12,
+"hq_13",
+"İnək hansı hərflə başlayır?"
+],
+"254": [
+12,
+"hq_14",
+"Jaket hansı hərflə başlayır?"
+],
+"255": [
+12,
+"hq_15",
+"Kəpənək hansı hərflə başlayır?"
+],
+"256": [
+12,
+"hq_16",
+"Qarpız hansı hərflə başlayır?"
+],
+"257": [
+12,
+"hq_17",
+"Limon hansı hərflə başlayır?"
+],
+"258": [
+12,
+"hq_18",
+"Maşın hansı hərflə başlayır?"
+],
+"259": [
+12,
+"hq_19",
+"Nərdivan hansı hərflə başlayır?"
+],
+"260": [
+12,
+"hq_20",
+"Oyuncaq hansı hərflə başlayır?"
+],
+"261": [
+12,
+"hq_21",
+"Ördək hansı hərflə başlayır?"
+],
+"262": [
+12,
+"hq_22",
+"Pişik hansı hərflə başlayır?"
+],
+"263": [
+12,
+"hq_23",
+"Raket hansı hərflə başlayır?"
+],
+"264": [
+12,
+"hq_24",
+"Saat hansı hərflə başlayır?"
+],
+"265": [
+12,
+"hq_25",
+"Şar hansı hərflə başlayır?"
+],
+"266": [
+12,
+"hq_26",
+"Top hansı hərflə başlayır?"
+],
+"267": [
+12,
+"hq_27",
+"Ulduz hansı hərflə başlayır?"
+],
+"268": [
+12,
+"hq_28",
+"Üzüm hansı hərflə başlayır?"
+],
+"269": [
+12,
+"hq_29",
+"Velosiped hansı hərflə başlayır?"
+],
+"270": [
+12,
+"hq_30",
+"Yumurta hansı hərflə başlayır?"
+],
+"271": [
+12,
+"hq_31",
+"Zürafə hansı hərflə başlayır?"
+]
+}

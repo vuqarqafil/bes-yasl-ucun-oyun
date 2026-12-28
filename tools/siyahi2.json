@@ -1,0 +1,502 @@
+{
+"272": [
+13,
+"spring",
+"Yaz gəldi! Bax, çiçəklər açıldı!"
+],
+"273": [
+13,
+"summer",
+"Yay gəldi! Günəş parlayır!"
+],
+"274": [
+13,
+"autumn",
+"Payız gəldi! Yarpaqlar saraldı!"
+],
+"275": [
+13,
+"winter",
+"Qış gəldi! Bax, qar yağır!"
+],
+"276": [
+13,
+"flowers",
+"Gəl, anana çiçək yığaq!"
+],
+"277": [
+13,
+"flowers2",
+"İndi çiçəkləri anana apar!"
+],
+"278": [
+13,
+"flowers3",
+"Sağ ol, balam! Nə gözəl çiçəklərdir!"
+],
+"279": [
+13,
+"melon",
+"Gəl, qarpız yığaq!"
+],
+"280": [
+13,
+"leaves",
+"Gəl, yarpaqların üstünə tullanaq!"
+],
+"281": [
+13,
+"snowman",
+"Gəl, qar adamı düzəldək! Qar topuna toxun!"
+],
+"282": [
+13,
+"snow3",
+"İndi ona burun və papaq qoyaq!"
+],
+"283": [
+13,
+"snow4",
+"Qar adamı hazırdır! Afərin, Ravin!"
+],
+"284": [
+14,
+"market",
+"Gəl, bazara gedək!"
+],
+"285": [
+14,
+"market0",
+"Bazara xoş gəldin!"
+],
+"286": [
+14,
+"buy_egg",
+"Mənə yumurta ver!"
+],
+"287": [
+14,
+"buy_milk",
+"Mənə süd ver!"
+],
+"288": [
+14,
+"buy_carrot",
+"Mənə kök ver!"
+],
+"289": [
+14,
+"buy_tomato",
+"Mənə pomidor ver!"
+],
+"290": [
+14,
+"buy_corn",
+"Mənə qarğıdalı ver!"
+],
+"291": [
+14,
+"buy_pumpkin",
+"Mənə balqabaq ver!"
+],
+"292": [
+14,
+"buy_apple",
+"Mənə alma ver!"
+],
+"293": [
+14,
+"buy_honey",
+"Mənə bal ver!"
+],
+"294": [
+14,
+"buy_fish",
+"Mənə balıq ver!"
+],
+"295": [
+14,
+"buy_no",
+"Yox, mən bunu istəmirəm! Bir də yoxla!"
+],
+"296": [
+14,
+"buy_ok",
+"Çox sağ ol! Bu da sənin pulun!"
+],
+"297": [
+14,
+"market2",
+"Hamısını satdın! Afərin, Ravin!"
+],
+"298": [
+14,
+"market3",
+"Səbətimiz boşdur! Gəl, məhsul yığaq!"
+],
+"299": [
+14,
+"shop",
+"Gəl, fermaya nəsə alaq!"
+],
+"300": [
+14,
+"shop_no",
+"Pulun çatmır! Bir az da sat!"
+],
+"301": [
+14,
+"shop_ok",
+"Bax, fermamız nə gözəl oldu!"
+],
+"302": [
+15,
+"syl_0",
+"Al … Ma … Alma!"
+],
+"303": [
+15,
+"syl_1",
+"Ba … Lıq … Balıq!"
+],
+"304": [
+15,
+"syl_2",
+"Cü … Cə … Cücə!"
+],
+"305": [
+15,
+"syl_3",
+"Çə … Tir … Çətir!"
+],
+"306": [
+15,
+"syl_4",
+"Də … Və … Dəvə!"
+],
+"307": [
+15,
+"syl_5",
+"İ … Nək … İnək!"
+],
+"308": [
+15,
+"syl_6",
+"Li … Mon … Limon!"
+],
+"309": [
+15,
+"syl_7",
+"Ma … Şın … Maşın!"
+],
+"310": [
+15,
+"syl_8",
+"Ör … Dək … Ördək!"
+],
+"311": [
+15,
+"syl_9",
+"Pi … Şik … Pişik!"
+],
+"312": [
+15,
+"syl_10",
+"Xo … Ruz … Xoruz!"
+],
+"313": [
+15,
+"syl_11",
+"Qar … Pız … Qarpız!"
+],
+"314": [
+15,
+"syl_12",
+"Ul … Duz … Ulduz!"
+],
+"315": [
+15,
+"syl_13",
+"Kə … Pə … Nək … Kəpənək!"
+],
+"316": [
+15,
+"syl_14",
+"Zü … Ra … Fə … Zürafə!"
+],
+"317": [
+15,
+"syl_15",
+"Yu … Mur … Ta … Yumurta!"
+],
+"318": [
+16,
+"q_syl",
+"Hecalardan söz düzəlt!"
+],
+"319": [
+16,
+"q_name",
+"Gəl, öz adını yazaq!"
+],
+"320": [
+16,
+"name_ok",
+"Bu, sənin adındır. Ravin!"
+],
+"321": [
+16,
+"q_add",
+"Gəl, toplayaq!"
+],
+"322": [
+16,
+"plus",
+"Üstəgəl!"
+],
+"323": [
+16,
+"equal",
+"Neçə edir?"
+],
+"324": [
+16,
+"q_color",
+"Şəkli rənglə!"
+],
+"325": [
+16,
+"color_ok",
+"Nə gözəl rənglədin!"
+],
+"326": [
+16,
+"q_puz",
+"Şəkli düzəlt!"
+],
+"327": [
+16,
+"c_red",
+"Qırmızı!"
+],
+"328": [
+16,
+"c_yellow",
+"Sarı!"
+],
+"329": [
+16,
+"c_green",
+"Yaşıl!"
+],
+"330": [
+16,
+"c_blue",
+"Mavi!"
+],
+"331": [
+16,
+"c_orange",
+"Narıncı!"
+],
+"332": [
+16,
+"c_purple",
+"Bənövşəyi!"
+],
+"333": [
+16,
+"c_pink",
+"Çəhrayı!"
+],
+"334": [
+16,
+"c_brown",
+"Qəhvəyi!"
+],
+"335": [
+17,
+"dress",
+"Nə geyinmək istəyirsən?"
+],
+"336": [
+17,
+"dress_new",
+"Sənin yeni paltarın var!"
+],
+"337": [
+17,
+"dress_no",
+"Bunun üçün daha çox ulduz yığ!"
+],
+"338": [
+17,
+"o_farm",
+"Fermer!"
+],
+"339": [
+17,
+"o_foot",
+"Futbolçu!"
+],
+"340": [
+17,
+"o_cook",
+"Aşpaz!"
+],
+"341": [
+17,
+"o_doc",
+"Həkim!"
+],
+"342": [
+17,
+"o_fire",
+"Yanğınsöndürən!"
+],
+"343": [
+17,
+"o_hero",
+"Super qəhrəman!"
+],
+"344": [
+17,
+"o_king",
+"Şahzadə!"
+],
+"345": [
+17,
+"o_astro",
+"Kosmonavt!"
+],
+"346": [
+17,
+"friends",
+"Dostların gəldi! Gəl, onlarla oynayaq!"
+],
+"347": [
+17,
+"ball",
+"Gəl, top oynayaq! Topa toxun!"
+],
+"348": [
+17,
+"goal",
+"Qol! Afərin, Ravin!"
+],
+"349": [
+17,
+"seek",
+"Dostların gizləndi! Gəl, onları tapaq!"
+],
+"350": [
+17,
+"found1",
+"Tapdın!"
+],
+"351": [
+17,
+"seek2",
+"Hamısını tapdın! Afərin, Ravin!"
+],
+"352": [
+18,
+"race",
+"Gəl, yarışaq! Traktora min!"
+],
+"353": [
+18,
+"raceh",
+"Gəl, at yarışına çıxaq! Ata min!"
+],
+"354": [
+18,
+"ready",
+"Hazır ol!"
+],
+"355": [
+18,
+"go",
+"Getdik!"
+],
+"356": [
+18,
+"boost",
+"Daha sürətli! Ekrana toxun!"
+],
+"357": [
+18,
+"race1",
+"Birinci sən oldun! Afərin, Ravin!"
+],
+"358": [
+18,
+"race2",
+"Əla yarış oldu! Bir də yarışarıq!"
+],
+"359": [
+18,
+"fox",
+"Tülkü gəlir! Gəl, toyuqları qoruyaq!"
+],
+"360": [
+18,
+"fox2",
+"Tülküyə toxun, qaçsın!"
+],
+"361": [
+18,
+"fox3",
+"Toyuqları qorudun! Afərin, Ravin!"
+],
+"362": [
+18,
+"fox4",
+"Tülkü də acıb! Gəl, ona balıq verək!"
+],
+"363": [
+18,
+"fox5",
+"İndi tülkü bizim dostumuzdur!"
+],
+"364": [
+18,
+"tre",
+"Fermada xəzinə gizlənib! Gəl, onu axtaraq!"
+],
+"365": [
+18,
+"cold",
+"Soyuqdur! Başqa yerə get!"
+],
+"366": [
+18,
+"warm",
+"İlıqdır! Yaxınlaşırsan!"
+],
+"367": [
+18,
+"hot",
+"İstidir! Çox yaxındır!"
+],
+"368": [
+18,
+"dighere",
+"Buranı qaz!"
+],
+"369": [
+18,
+"tre2",
+"Xəzinəni tapdın! Afərin, Ravin!"
+],
+"370": [
+18,
+"catch",
+"Keçi qaçdı! Gəl, onu tutaq!"
+],
+"371": [
+18,
+"catch2",
+"Keçini tutdun! Afərin, Ravin!"
+]
+}

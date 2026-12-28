@@ -1,0 +1,687 @@
+{
+"372": [
+19,
+"pfeed",
+"Heyvanlar acdır! Gəl, onları yemləyək!"
+],
+"373": [
+19,
+"pwait",
+"Onlar yeyir. Bir az gözləyək!"
+],
+"374": [
+19,
+"pready",
+"Məhsul hazırdır! Gəl, onu yığaq!"
+],
+"375": [
+19,
+"pgot",
+"Məhsulu anbara yığdıq! Afərin, Ravin!"
+],
+"376": [
+19,
+"sow",
+"Gəl, tarlada toxum əkək!"
+],
+"377": [
+19,
+"sow2",
+"Nə əkək? Birini seç!"
+],
+"378": [
+19,
+"sow3",
+"Toxum əkildi! İndi onu sulayaq!"
+],
+"379": [
+19,
+"sow4",
+"Tarla böyüyür. Bir az gözləyək!"
+],
+"380": [
+19,
+"reap",
+"Məhsul yetişib! Gəl, onu yığaq!"
+],
+"381": [
+19,
+"store",
+"Gəl, anbara baxaq!"
+],
+"382": [
+19,
+"store2",
+"Bu, sənin anbarındır! Gör nə qədər məhsulun var!"
+],
+"383": [
+19,
+"store3",
+"Anbar boşdur! Gəl, məhsul yığaq!"
+],
+"384": [
+19,
+"sell",
+"Gəl, anbardakı məhsulları sataq!"
+],
+"385": [
+20,
+"g_egg",
+"Yumurta!"
+],
+"386": [
+20,
+"g_milk",
+"Süd!"
+],
+"387": [
+20,
+"g_wool",
+"Yun!"
+],
+"388": [
+20,
+"g_cheese",
+"Pendir!"
+],
+"389": [
+20,
+"g_feather",
+"Lələk!"
+],
+"390": [
+20,
+"g_honey",
+"Bal!"
+],
+"391": [
+20,
+"g_fish",
+"Balıq!"
+],
+"392": [
+20,
+"g_apple",
+"Alma!"
+],
+"393": [
+20,
+"g_carrot",
+"Kök!"
+],
+"394": [
+20,
+"g_tomato",
+"Pomidor!"
+],
+"395": [
+20,
+"g_corn",
+"Qarğıdalı!"
+],
+"396": [
+20,
+"g_pumpkin",
+"Balqabaq!"
+],
+"397": [
+20,
+"g_wheat",
+"Buğda!"
+],
+"398": [
+20,
+"g_cabbage",
+"Kələm!"
+],
+"399": [
+21,
+"buy_wool",
+"Mənə yun ver!"
+],
+"400": [
+21,
+"buy_cheese",
+"Mənə pendir ver!"
+],
+"401": [
+21,
+"buy_feather",
+"Mənə lələk ver!"
+],
+"402": [
+21,
+"buy_wheat",
+"Mənə buğda ver!"
+],
+"403": [
+21,
+"buy_cabbage",
+"Mənə kələm ver!"
+],
+"404": [
+22,
+"sib1",
+"Aylin və Uğur səni çağırır! Gəl, onların yanına gedək!"
+],
+"405": [
+22,
+"sib2",
+"Aylin və Uğur səni çox sevir! Afərin, Ravin!"
+],
+"406": [
+22,
+"aylin",
+"Aylin!"
+],
+"407": [
+22,
+"ugur",
+"Uğur!"
+],
+"408": [
+22,
+"sibplay",
+"Nə oynayaq? Birini seç!"
+],
+"409": [
+22,
+"follow",
+"Aylin və Uğur səninlə gəlir!"
+],
+"410": [
+22,
+"friends2",
+"Gəl, Aylin və Uğurla top oynayaq!"
+],
+"411": [
+22,
+"seek_s",
+"Aylin və Uğur gizləndi! Gəl, onları tapaq!"
+],
+"412": [
+22,
+"found_a",
+"Aylini tapdın!"
+],
+"413": [
+22,
+"found_u",
+"Uğuru tapdın!"
+],
+"414": [
+22,
+"tag",
+"Qaçdı-tutdu oynayaq! Aylini və Uğuru tut!"
+],
+"415": [
+22,
+"tag_a",
+"Aylini tutdun!"
+],
+"416": [
+22,
+"tag_u",
+"Uğuru tutdun!"
+],
+"417": [
+22,
+"tag2",
+"Hamısını tutdun! Afərin, Ravin!"
+],
+"418": [
+22,
+"team",
+"Gəl, heyvanları birlikdə yemləyək!"
+],
+"419": [
+22,
+"team2",
+"Birlikdə necə də tez bitdi! Afərin!"
+],
+"420": [
+22,
+"help_a",
+"Bax, Aylin heyvanları yemləyir!"
+],
+"421": [
+22,
+"help_u",
+"Bax, Uğur tarlanı sulayır!"
+],
+"422": [
+23,
+"build",
+"Gəl, fermanı özümüz bəzəyək!"
+],
+"423": [
+23,
+"build1",
+"Nə qoymaq istəyirsən? Birini seç!"
+],
+"424": [
+23,
+"build2",
+"Onu hara qoyaq? Yerə toxun!"
+],
+"425": [
+23,
+"build3",
+"Bura olmaz! Başqa yer seç!"
+],
+"426": [
+23,
+"build4",
+"Nə gözəl oldu! Afərin, Ravin!"
+],
+"427": [
+23,
+"build5",
+"Onu götürdün! İndi yeni yerinə qoy!"
+],
+"428": [
+24,
+"ord",
+"Sifariş gəldi! Gəl, lövhəyə baxaq!"
+],
+"429": [
+24,
+"ord1",
+"Kimə kömək edək? Birini seç!"
+],
+"430": [
+24,
+"ord_no",
+"Anbarda çatmır! Gəl, əvvəl məhsul yığaq!"
+],
+"431": [
+24,
+"ord2",
+"Sifarişi anbardan yığ!"
+],
+"432": [
+24,
+"ord_x",
+"Bu lazım deyil! Bir də bax!"
+],
+"433": [
+24,
+"ord3",
+"Hamısı hazırdır! İndi traktora min!"
+],
+"434": [
+24,
+"ord4",
+"Gəl, sifarişi evə aparaq!"
+],
+"435": [
+24,
+"ord5",
+"Çox sağ ol, Ravin! Sən bizə çox kömək etdin!"
+],
+"436": [
+25,
+"cook",
+"Gəl, yemək bişirək!"
+],
+"437": [
+25,
+"cook1",
+"Nə bişirək? Birini seç!"
+],
+"438": [
+25,
+"cook_no",
+"Məhsul çatmır! Gəl, əvvəl yığaq!"
+],
+"439": [
+25,
+"k_add",
+"Məhsulları qaba qoy!"
+],
+"440": [
+25,
+"k_grind",
+"Dəyirmanı fırlat, un üyüdək!"
+],
+"441": [
+25,
+"k_knead",
+"Xəmiri yoğur! Toxun!"
+],
+"442": [
+25,
+"k_bake",
+"Sobaya qoyduq! Qızaranda çıxar!"
+],
+"443": [
+25,
+"k_chop",
+"Gəl, doğrayaq! Toxun!"
+],
+"444": [
+25,
+"k_crack",
+"Yumurtaları sındır!"
+],
+"445": [
+25,
+"k_flip",
+"İndi çevir!"
+],
+"446": [
+25,
+"k_pop",
+"Popkorn partlayır! Tut onları!"
+],
+"447": [
+25,
+"k_fill",
+"Almaları piroqun üstünə düz!"
+],
+"448": [
+25,
+"k_done",
+"Yemək hazırdır! Afərin, Ravin!"
+],
+"449": [
+26,
+"g_bread",
+"Çörək!"
+],
+"450": [
+26,
+"g_omlet",
+"Qayğanaq!"
+],
+"451": [
+26,
+"g_salad",
+"Salat!"
+],
+"452": [
+26,
+"g_pie",
+"Alma piroqu!"
+],
+"453": [
+26,
+"g_popcorn",
+"Popkorn!"
+],
+"454": [
+26,
+"g_soup",
+"Şorba!"
+],
+"455": [
+26,
+"g_butter",
+"Kərə yağı!"
+],
+"456": [
+26,
+"g_yogurt",
+"Qatıq!"
+],
+"457": [
+26,
+"g_ice",
+"Dondurma!"
+],
+"458": [
+26,
+"buy_bread",
+"Mənə çörək ver!"
+],
+"459": [
+26,
+"buy_omlet",
+"Mənə qayğanaq ver!"
+],
+"460": [
+26,
+"buy_salad",
+"Mənə salat ver!"
+],
+"461": [
+26,
+"buy_pie",
+"Mənə alma piroqu ver!"
+],
+"462": [
+26,
+"buy_popcorn",
+"Mənə popkorn ver!"
+],
+"463": [
+26,
+"buy_soup",
+"Mənə şorba ver!"
+],
+"464": [
+26,
+"buy_butter",
+"Mənə yağ ver!"
+],
+"465": [
+26,
+"buy_yogurt",
+"Mənə qatıq ver!"
+],
+"466": [
+26,
+"buy_ice",
+"Mənə dondurma ver!"
+],
+"467": [
+27,
+"care",
+"Balalar səni gözləyir! Gəl, onlara baxaq!"
+],
+"468": [
+27,
+"care1",
+"Ona ad qoyaq! Birini seç!"
+],
+"469": [
+27,
+"care_m",
+"O acdır! Ona süd ver!"
+],
+"470": [
+27,
+"care_w",
+"Gəl, onu təmizləyək!"
+],
+"471": [
+27,
+"care_p",
+"O, oynamaq istəyir! Gəl, oynayaq!"
+],
+"472": [
+27,
+"care_ok",
+"Bax, o böyüyür!"
+],
+"473": [
+27,
+"care_big",
+"Bax, o böyüdü! Sən ona çox yaxşı baxdın!"
+],
+"474": [
+27,
+"care_new",
+"Yeni bala doğuldu!"
+],
+"475": [
+27,
+"care_no",
+"O indi razıdır. Bir az sonra gəl!"
+],
+"476": [
+27,
+"nm_star",
+"Ulduz!"
+],
+"477": [
+27,
+"nm_cloud",
+"Bulud!"
+],
+"478": [
+27,
+"nm_sun",
+"Günəş!"
+],
+"479": [
+27,
+"nm_bolt",
+"Şimşək!"
+],
+"480": [
+27,
+"nm_candy",
+"Şəkər!"
+],
+"481": [
+27,
+"nm_flower",
+"Çiçək!"
+],
+"482": [
+27,
+"nm_snow",
+"Qar!"
+],
+"483": [
+27,
+"nm_moon",
+"Aypara!"
+],
+"484": [
+27,
+"nm_nut",
+"Fındıq!"
+],
+"485": [
+27,
+"nm_wool",
+"Pambıq!"
+],
+"486": [
+27,
+"nm_honey",
+"Bal!"
+],
+"487": [
+27,
+"nm_apple",
+"Alma!"
+],
+"488": [
+27,
+"name_bunny",
+"Bu, bala dovşandır!"
+],
+"489": [
+27,
+"name_puppy",
+"Bu, balaca küçükdür!"
+],
+"490": [
+28,
+"ny0",
+"Yeni iliniz mübarək, Ravin!"
+],
+"491": [
+28,
+"ny1",
+"Gəl, yolkanı bəzəyək!"
+],
+"492": [
+28,
+"ny2",
+"Yolka nə gözəl oldu! Afərin, Ravin!"
+],
+"493": [
+28,
+"ny3",
+"Gəl, hədiyyələri yolkanın altına yığaq!"
+],
+"494": [
+28,
+"ny4",
+"Gəl, qartopu oynayaq! Aylinə və Uğura toxun!"
+],
+"495": [
+28,
+"ny5",
+"Şaxta baba sənə hədiyyə gətirib! Gəl, açaq!"
+],
+"496": [
+28,
+"nv0",
+"Novruz bayramın mübarək, Ravin!"
+],
+"497": [
+28,
+"nv1",
+"Gəl, səməni sulayaq!"
+],
+"498": [
+28,
+"nv2",
+"Səməni göyərdi! Ona qırmızı lent bağladıq!"
+],
+"499": [
+28,
+"nv3",
+"Tonqalın üstündən tullanaq! Amma yalnız böyüklərin yanında!"
+],
+"500": [
+28,
+"nv4",
+"Gəl, yumurta boyayaq!"
+],
+"501": [
+28,
+"nv5",
+"Kosa sənə bayram payı gətirib! Gəl, açaq!"
+],
+"502": [
+28,
+"nv6",
+"Nə gözəl yumurta oldu! Afərin, Ravin!"
+],
+"503": [
+28,
+"bd0",
+"Ad günün mübarək, Ravin!"
+],
+"504": [
+28,
+"bd_a",
+"Bu gün Aylinin ad günüdür!"
+],
+"505": [
+28,
+"bd_u",
+"Bu gün Uğurun ad günüdür!"
+],
+"506": [
+28,
+"bd1",
+"Gəl, torta şam düzək!"
+],
+"507": [
+28,
+"bd2",
+"İndi şamları söndür!"
+],
+"508": [
+28,
+"bd3",
+"Gəl, hədiyyələri açaq!"
+]
+}

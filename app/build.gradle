@@ -1,0 +1,16 @@
+plugins { id "com.android.application" version "8.7.3" }
+android {
+    namespace "az.ravin.ferma"
+    compileSdk 35
+    defaultConfig { applicationId "az.ravin.ferma"; minSdk 26; targetSdk 34; versionCode 16; versionName "12.0" }
+    compileOptions { sourceCompatibility JavaVersion.VERSION_17; targetCompatibility JavaVersion.VERSION_17 }
+    // Yeniləmə köhnənin üstünə yazılsın deyə həmişə eyni açar
+    // Açar və şifrəsi repozitoriyada saxlanmır: kök qovluqda ravin.keystore və imza.properties (storePassword, keyPassword) olmalıdır
+    def imza = new Properties(); def imzaF = rootProject.file("imza.properties"); if (imzaF.exists()) imzaF.withInputStream { imza.load(it) }
+    signingConfigs { debug { if (imzaF.exists()) { storeFile rootProject.file("ravin.keystore"); storePassword imza.storePassword; keyAlias "androiddebugkey"; keyPassword imza.keyPassword } } }
+    buildTypes { debug { debuggable false } }
+    sourceSets { main { assets.srcDirs = [layout.buildDirectory.dir("web")] } }
+    androidResources { noCompress += ["ogg", "mp3"] }
+}
+def web = tasks.register("copyWeb", Copy) { from "../game/www"; into layout.buildDirectory.dir("web/www") }
+tasks.named("preBuild") { dependsOn web }
