@@ -7,6 +7,7 @@ import {setThumb} from './club.js';
 import {init as initFun} from './fun.js';
 import {initAction} from './action.js';
 import {initGfx} from './gfx.js';
+import {initLife} from './life.js';
 import {initTales} from './tales.js';
 import {initMap} from './map.js';
 import {initHoliday} from './holiday.js';
@@ -29,7 +30,7 @@ let gpu='';try{const g=R.getContext(),e=g.getExtension('WEBGL_debug_renderer_inf
 const strong=/Adreno \(TM\) [789]\d\d|Immortalis|Mali-G7[1-9]|Mali-G[67]\d\d|NVIDIA|Radeon|Apple/i.test(gpu),qp=new URLSearchParams(location.search).get('q');
 const Q=(qp?qp==='high':strong)?{tex:4096,mask:640,shadow:3072,grass:14000,flowers:800,rain:900,dpr:2.5}:{tex:4096,mask:512,shadow:2048,grass:7000,flowers:380,rain:500,dpr:1.75};
 R.setPixelRatio(Math.min(devicePixelRatio||1,Q.dpr));R.shadowMap.enabled=true;R.shadowMap.type=T.PCFShadowMap;R.toneMapping=T.NeutralToneMapping;R.toneMappingExposure=.93;
-const scene=new T.Scene(),cam=new T.PerspectiveCamera(42,1,.3,600),W=build(scene,Q,R),GX=initGfx({R,scene,cam,W,strong,get:()=>S.set&&S.set.g,force:qp&&{low:'2',high:'3',lite:'1'}[qp]});GX.apply();
+const scene=new T.Scene(),cam=new T.PerspectiveCamera(42,1,.3,600),W=build(scene,Q,R),GX=initGfx({R,scene,cam,W,strong,get:()=>S.set&&S.set.g,mem:v=>{if(v!==undefined){(S.set??={}).ga=v;save()}return S.set&&S.set.ga},force:qp&&{low:'2',high:'3',lite:'1'}[qp]});GX.apply();
 function size(){R.setSize(innerWidth,innerHeight);cam.aspect=innerWidth/innerHeight;cam.updateProjectionMatrix()}addEventListener('resize',()=>{size();GX.apply()});size();
 
 // ---------- hissəciklər
@@ -143,7 +144,7 @@ const ask=(v,cb)=>{lastSay=v;idle=0;A.say(v,cb)};
 $('say').onclick=()=>{A.init();if(lastSay)A.say(lastSay)};
 const here=()=>driving?TR.g.position:pos;
 function done(v,p){if(mis)X.earned(mis.id,mis);const q=(p||here()).clone().setY(2);mis=null;lastSay=null;camF=null;$('build').classList.remove('pu');if(aside){mis=aside.mis;lastSay=aside.l;aside=null}$('num').className='';A.win();if(!driving&&!pl.tw)act('cheer',1.6);burst('star',q,14,{sp:3,up:3});const g=addStar(q);X.checkFit();A.say(v||['p'+(1+praise++%8)],()=>later(()=>g?dropGift():next(500),500))}
-const ORDER=['feed','race','sib','care','pens','order','cook','milk','sow','fox','store','eggs','dairy','treasure','team','build','garden','care','order','market','shop','chicks','catch','drive','go_club','ride','tag','sow','cook','build','hide','race','pens','apples','feed','race','home','ball','balloons','sow','team','order','fox','market','shop','shear','fish','fence','feed','honey','treasure','care','pens','seek','hay','sow','wash','dinner','cook','order','market','shop','build','race','feed','forest','wood','night'],COLD=['garden','fish','honey','apples'];S.sq??=0;let lastFed='';
+const ORDER=['feed','race','sib','tale','care','pens','order','cook','milk','sow','fox','store','eggs','dairy','treasure','team','build','garden','care','order','market','shop','chicks','catch','drive','go_club','ride','tag','sow','cook','build','hide','race','pens','apples','feed','race','home','ball','balloons','sow','team','order','fox','market','shop','shear','fish','fence','feed','honey','treasure','care','pens','seek','hay','sow','wash','dinner','cook','order','market','shop','build','race','feed','forest','wood','tale','night'],COLD=['garden','fish','honey','apples'];S.sq??=0;let lastFed='';
 function next(ms=0){later(()=>{if(mis||gift||clubOpen())return;if(S.mi>2&&S.baby.d!==day()&&S.bd!==day()){S.bd=day();save();MIS.baby();return}if(++S.sq>=9){S.sq=0;save();X.newSeason(()=>MIS.season());mis={id:'wait',target:()=>null};return}if(S.mi>3&&!LEARN.doneToday()&&S.lq!==day()&&(S.lc=(S.lc||0)+1)>=3){S.lq=day();S.lc=0;save();MIS.lesson();return}if(X.holNext&&X.holNext())return;let id=ORDER[S.mi++%ORDER.length];while(S.sea===3&&COLD.includes(id))id=ORDER[S.mi++%ORDER.length];save();if(id!=='night'&&S.sea!==3&&S.mi%9===5)weather();MIS[id]()},ms)}
 function weather(){W.rT=1;later(()=>{if(!A.talking())A.say('rain')},900);later(()=>{W.rT=0;W.bT=1},22000);later(()=>{if(!A.talking())A.say('rainbow')},24000);later(()=>W.bT=0,45000)}
 function number(n,cls='on'){$('num').textContent=n;$('num').className='';void $('num').offsetWidth;$('num').className=cls}
@@ -307,7 +308,7 @@ function tickPlayer(dt){let mv=0,sp0=0;if(pl.tw){const w=pl.tw;w.t+=dt/w.d;const
  pl.bl=(pl.bl??2)-dt;if(pl.bl<-.12)pl.bl=rnd(2,4.5);P.eyes.scale.y=pl.bl<0?.1:1}
 function frame(now){requestAnimationFrame(frame);const raw=(now-last)/1000;last=now;if(document.hidden||paused||panelOpen()||parentOpen()||isResting())return;if(started&&raw<2&&parentTick(raw))return;if(clubOpen())return;const dt=Math.min(.05,raw)*(G.speed||1);const N=G.sub||1;for(let i=0;i<N;i++)step(dt);if(X.tale){X.tale(dt)}else GX.render(cam,{focus:cam.position.distanceTo(camF?camF.p:here())});
  // zəif cihazda keyfiyyəti özü azaldır
- if(started&&raw<.3&&!G.noq){fa+=raw;fn++;if(fa>2.5){const f=fn/fa;fa=fn=0;if(++warm>1)GX.slow(f)}}}
+ if(started&&raw<1&&!G.noq&&!X.tale){fa+=raw;fn++;if(fa>2.5){const f=fn/fa;fa=fn=0;if(++warm>1)GX.slow(f)}}}
 let cfv=42;
 function step(dt){clock+=dt;X.dt=dt;for(let i=tms.length;i--;)if(tms[i].t<=clock){const f=tms.splice(i,1)[0].f;f()}
  tickPlayer(dt);zoo.forEach(a=>tickAnimal(a,dt));tickPlots(dt);W.night=damp(W.night,W.nT||0,1.1,dt);W.rainy=damp(W.rainy,W.rT||0,1,dt);W.bow=damp(W.bow,W.bT||0,.8,dt);W.go=started&&intro<2?-9:13;W.yaw=CY*cw;W.tick(dt,here(),inside);tickCart(dt);folk.forEach(f=>tickFolk(f,dt));
@@ -340,12 +341,13 @@ initBuild(X);Object.assign(X,{mount,cartOn:()=>{if(cart)scene.remove(cart.g);car
 initBabies(Object.assign(X,{addAnimal,beside,offDo:g=>dismount(g),mkBaby:k=>(k==='lamb'?m.ANIMALS.sheep(.62):k==='kid'?m.ANIMALS.goat(.58):k==='bunny'?m.ANIMALS.rabbit(.62):k==='puppy'?m.ANIMALS.dog(.58):m.ANIMALS[k]()).g}));
 initHoliday(Object.assign(X,{bgm:()=>bgm()}));setHolCb(()=>X.setHol());
 X.goTale=()=>{if(inside)shelfGo();else walk(DOOR.x,DOOR.z,.8,()=>enter(()=>shelfGo()))};$('book').onclick=()=>{if(!inside)return;A.pop();shelfGo()};
-initTales(Object.assign(X,{R,W,LEARN,ptex2:PT,addStar:p=>addStar(p),evt:(...a)=>evt(...a)}));initMap(Object.assign(X,{R,goal:()=>goal(),useGoal:()=>useGoal(),leave:f=>leave(f),cutv:m.cut,ravinHead:()=>{const p=m.person({head:'ravin',body:'farm',hat:'straw'});p.legs.forEach(l=>l.scale.setScalar(.01));p.arms.forEach(l=>l.scale.setScalar(.01));return p.g}}));
+initLife(X);initTales(Object.assign(X,{R,W,LEARN,ptex2:PT,addStar:p=>addStar(p),evt:(...a)=>evt(...a)}));initMap(Object.assign(X,{R,goal:()=>goal(),useGoal:()=>useGoal(),leave:f=>leave(f),cutv:m.cut,ravinHead:()=>{const p=m.person({head:'ravin',body:'farm',hat:'straw'});p.legs.forEach(l=>l.scale.setScalar(.01));p.arms.forEach(l=>l.scale.setScalar(.01));return p.g}}));
 MIS.cook=()=>{const k=Object.values(FOOD2).some(r=>Object.entries(r[0]).every(([g,n])=>(S.bag[g]||0)>=n));if(!k){MIS.pens();return}mis={id:'cook',target:()=>DD,go:goKitchen};ask('cook')};
 const bgm=()=>{if(started)A.music(W.nT?'m_night':mtd()?'m_drive':'m_day')};
 const camBtn=()=>$('cres').classList.toggle('on',Math.abs(CY)>.03||Math.abs(CZ-1)>.04||Math.abs(CP)>.03);
 const camReset=()=>{CY=CP=0;CZ=1;S.cam=[0,1,0];save();camBtn()};$('cres').onclick=()=>{A.pop();camReset()};camBtn();
-const UI=X.UI=initSettings({S,save,bgm,thumb:X.thumb,reset:camReset,ravin:()=>{const p=m.person({head:'ravin',body:'farm',hat:'straw'});p.arms[1].rotation.set(-2.7,0,.4);return p.g}});
+const UI=X.UI=initSettings({gfx:()=>{GX.apply();GX.render()},S,save,bgm,thumb:X.thumb,reset:camReset,ravin:()=>{const p=m.person({head:'ravin',body:'farm',hat:'straw'});p.arms[1].rotation.set(-2.7,0,.4);return p.g}});
+if(S.v14===undefined){if(S.mi>2&&S.v11)while(ORDER[S.mi%ORDER.length]!=='tale')S.mi++;S.v14=1;save()}
 if(S.v11===undefined){if(S.mi>2&&S.v10)while(ORDER[S.mi%ORDER.length]!=='care')S.mi++;S.v11=1;save()}
 if(S.v10===undefined){if(S.mi>2&&S.v9)while(ORDER[S.mi%ORDER.length]!=='cook')S.mi++;S.v10=1;save()}
 if(S.v9===undefined){if(S.mi>2&&S.v8)while(ORDER[S.mi%ORDER.length]!=='order')S.mi++;S.v9=1;save()}

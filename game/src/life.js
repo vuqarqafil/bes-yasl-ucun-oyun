@@ -1,0 +1,40 @@
+// 14.0: canlı dünya: quşlar, baca tüstüsü, fəsil yarpaqları, tullanan balıqlar, gecə fənərləri, Ravinin yanında əyilən ot
+import * as T from 'three';
+import * as m from './models.js';
+import {HOUSE,HOME,DAIRY,POND,treadAt} from './world.js';
+import {A} from './audio.js';
+const V=(x=0,y=0,z=0)=>new T.Vector3(x,y,z),rn=(a,b)=>a+Math.random()*(b-a),damp=(a,b,k,dt)=>a+(b-a)*(1-Math.exp(-k*dt));
+const soft=(f)=>{const c=document.createElement('canvas');c.width=c.height=128;const x=c.getContext('2d');f(x);const t=new T.CanvasTexture(c);t.colorSpace=T.SRGBColorSpace;return t};
+export function initLife(X){const{scene,W}=X,sea=m.sea.value;
+// quş
+const bird=(c,c2,k=1)=>{const g=new T.Group(),b=new m.B();b.sph(.16,c,0,0,0,{s:[.8,.8,1.35],c2});b.sph(.115,c,0,.11,.19,{c2});b.cone(.035,.1,'#ff9d2e',0,.1,.32,{r:[1.57,0,0],q:6});b.box(.13,.02,.2,c2,0,.03,-.26,{rad:.008});for(const s of[-1,1])b.sph(.02,'#1d1512',s*.075,.15,.26,{q:6,ao:1});g.add(b.mesh(m.M,true));g.w=[-1,1].map(s=>{const q=new m.B();q.sph(.2,c2,s*.2,0,0,{s:[1,.09,.55],q:9});const p=new T.Group();p.position.set(s*.07,.05,.02);p.add(q.mesh(m.M,false));g.add(p);return p});g.scale.setScalar(k);scene.add(g);return g};
+const flap=(g,a)=>{g.w[0].rotation.z=-a;g.w[1].rotation.z=a};
+// yuxarıda uçan dəstələr
+const flocks=[0,1].map(i=>({t:rn(0,9),x:-60+i*70,z:-10,d:i?1:-1,l:[...Array(6)].map((_,j)=>Object.assign(bird('#ffffff','#5d6f86',1.7),{ox:-(j+1>>1)*1.5,oz:(j%2?1:-1)*(j+1>>1)*1.1,ph:rn(0,6)}))}));
+// yerə qonan sərçələr
+const sp=['#c98a4e','#6db4ee','#f0744e','#f2c43d','#b98a5e'].map((c,i)=>Object.assign(bird(c,['#8a5a30','#2f79c0','#b8402a','#c98a14','#7d5638'][i],1.25),{st:0,t:i*1.4+2,p:V(),v:V()}));
+// tüstü
+const st=soft(x=>{const g=x.createRadialGradient(64,64,4,64,64,62);g.addColorStop(0,'rgba(255,255,255,.9)');g.addColorStop(.5,'rgba(255,255,255,.42)');g.addColorStop(1,'rgba(255,255,255,0)');x.fillStyle=g;x.fillRect(0,0,128,128)}),chim=(p,ry,s)=>V(p.x+(Math.cos(ry)*1.7+Math.sin(ry)*-1)*s,6.9*s,p.z+(-Math.sin(ry)*1.7+Math.cos(ry)*-1)*s),CH=[chim(HOUSE,.25,1),chim(HOME,0,1.36),chim(DAIRY,-.1,.82)],smoke=CH.flatMap((c,i)=>[...Array(9)].map((_,j)=>{const s=new T.Sprite(new T.SpriteMaterial({map:st,transparent:true,depthWrite:false,opacity:0,color:'#f4f6fa'}));scene.add(s);return{s,c,t:j/9}}));
+// havada uçan ləçək, yarpaq, qar
+const N=90,lg=new T.PlaneGeometry(.17,.11),lm=new T.MeshStandardMaterial({side:T.DoubleSide,roughness:.9,transparent:true}),lv=new T.InstancedMesh(lg,lm,N),LD=[...Array(N)].map(()=>({p:V(rn(-15,15),rn(0,8),rn(-14,10)),r:rn(0,6),s:rn(.7,1.3),f:rn(.5,1.1)})),O=new T.Object3D(),C=new T.Color();lv.frustumCulled=false;lv.instanceColor=new T.InstancedBufferAttribute(new Float32Array(N*3),3);scene.add(lv);let lk='';
+const PAL={spr:['#ffc1dc','#ff9fc8','#fff0f6'],aut:['#f08a24','#d8452a','#f5c33b','#b5651d'],win:['#ffffff','#eaf4ff'],sum:['#fff8d0','#e6ffc4']};
+// balıq
+const fish=(()=>{const b=new m.B();b.sph(.26,'#ff9a3d',0,0,0,{s:[.6,.85,1.4],c2:'#f0642a'});b.box(.05,.34,.24,'#ff7a2e',0,0,-.42,{rad:.02});b.box(.05,.18,.22,'#ff7a2e',0,.24,0,{rad:.02});for(const s of[-1,1])b.sph(.045,'#1d1512',s*.12,.06,.24,{q:7,ao:1});const e=b.mesh(m.MShiny||m.M);e.visible=false;scene.add(e);return e})();let ft=3,fj=null;
+// gecə fənərləri
+const gl=soft(x=>{const g=x.createRadialGradient(64,64,0,64,64,64);g.addColorStop(0,'rgba(255,238,180,1)');g.addColorStop(.16,'rgba(255,214,120,.6)');g.addColorStop(1,'rgba(255,180,70,0)');x.fillStyle=g;x.fillRect(0,0,128,128)}),hm=new T.MeshBasicMaterial({map:gl,transparent:true,blending:T.AdditiveBlending,depthWrite:false,opacity:0,fog:false}),L=W.lamps||[],dec=new T.InstancedMesh(new T.PlaneGeometry(9,9).rotateX(-1.5708),hm,Math.max(1,L.length));L.forEach(([x,z],i)=>{O.position.set(x,.09,z);O.rotation.set(0,0,0);O.scale.setScalar(1);O.updateMatrix();dec.setMatrixAt(i,O.matrix)});dec.frustumCulled=false;dec.visible=false;scene.add(dec);
+const hs=L.map(([x,z])=>{const s=new T.Sprite(new T.SpriteMaterial({map:gl,transparent:true,blending:T.AdditiveBlending,depthWrite:false,opacity:0,fog:false,color:'#ffe2a0'}));s.position.set(x,3.35,z);s.scale.setScalar(2.6);s.visible=false;scene.add(s);return s});
+let step=0;
+X.addTick(()=>{const dt=X.dt,h=X.here(),inn=X.inside(),n=W.night,r=W.rainy,T0=X.clock,day=n<.5&&r<.4;treadAt.value.set(h.x,h.z);
+ for(const f of flocks){f.x+=f.d*dt*5.2;if(Math.abs(f.x-h.x)>75){f.d*=-1;f.z=h.z+rn(-34,-6);f.x=h.x-f.d*70}for(const b of f.l){b.visible=!inn&&day;if(!b.visible)continue;b.position.set(f.x+b.ox*f.d,15+Math.sin(T0*.5+b.ph)*.6,f.z+b.oz);b.rotation.y=f.d*1.571;flap(b,Math.sin(T0*7+b.ph)*.65*(Math.sin(T0*.6+b.ph)>-.4?1:.15))}}
+ sp.forEach((b,i)=>{b.visible=!inn&&day&&sea.x<.5&&b.st>0;b.t-=dt;if(b.st===0){if(b.t<0&&!inn&&day){const a=rn(0,6.28),d=rn(5,9);b.p.set(h.x+Math.cos(a)*d,0,h.z+Math.sin(a)*d*.7);if(Math.hypot(b.p.x-POND.x,b.p.z-POND.z)<POND.r+1){b.t=1;return}b.a=b.p.clone().add(V(rn(-9,9),9,-8));b.st=1;b.k=0}}
+  else if(b.st===1){b.k=Math.min(1,b.k+dt/1.7);const e=1-(1-b.k)**2;b.position.lerpVectors(b.a,b.p,e);b.position.y=b.a.y*(1-e)+.16;b.rotation.set(0,Math.atan2(b.p.x-b.a.x,b.p.z-b.a.z),0);flap(b,Math.sin(T0*26+i)*.8);if(b.k===1){b.st=2;b.t=rn(5,12)}}
+  else if(b.st===2){const near=Math.hypot(h.x-b.position.x,h.z-b.position.z)<(X.driving()?5:2.6);const c=Math.floor(T0*1.6+i*.7);if(c!==b.c){b.c=c;b.hp=Math.random()<.45?1:0;b.pk=Math.random()<.5;if(b.hp)b.rotation.y+=rn(-1.2,1.2)}const q=(T0*1.6+i*.7)%1;b.position.y=.16+(b.hp?Math.abs(Math.sin(q*Math.PI))*.16:0);if(b.hp){b.position.x+=Math.sin(b.rotation.y)*dt*.5;b.position.z+=Math.cos(b.rotation.y)*dt*.5}b.rotation.x=b.pk&&!b.hp?Math.max(0,Math.sin(q*12.6))*.7:0;flap(b,.12);if(near||b.t<0){b.st=3;b.k=0;b.v.set((b.position.x-h.x)*.5+rn(-1,1),4.6,(b.position.z-h.z)*.5-2.4);if(near&&T0>step){step=T0+1.5;for(let j=0;j<3;j++)A.tone(2300+rn(0,700),j*.09,.07,'sine',.05,3100)}}}
+  else{b.k+=dt;b.position.addScaledVector(b.v,dt*1.5);b.rotation.set(-.3,Math.atan2(b.v.x,b.v.z),0);flap(b,Math.sin(T0*30+i)*.9);if(b.k>2.4){b.st=0;b.t=rn(2,8)}}});
+ for(const q of smoke){q.t+=dt*.17;if(q.t>1)q.t-=1;const v=!inn&&r<.6&&Math.abs(q.c.x-h.x)<45&&Math.abs(q.c.z-h.z)<45;q.s.visible=v;if(!v)continue;const t=q.t;q.s.position.set(q.c.x+t*t*2.6+Math.sin(t*7+q.c.x)*.18,q.c.y+t*4.6,q.c.z-t*.5);q.s.scale.setScalar(.55+t*2.3);q.s.material.opacity=Math.min(1,t*8)*(1-t)*.5*(1-n*.55)}
+ // yarpaqlar
+ const k=sea.x>.5?'win':sea.y>.5?'aut':sea.z>.5?'spr':'sum';if(k!==lk){lk=k;LD.forEach((q,i)=>lv.setColorAt(i,C.set(PAL[k][i%PAL[k].length])));lv.instanceColor.needsUpdate=true;lv.count=k==='sum'?16:N;lm.emissive.set(k==='win'?'#8fa6c4':'#000000')}lv.visible=!inn&&X.GX.lv>1;if(lv.visible){const w=m.wind.value;for(let i=0;i<lv.count;i++){const q=LD[i],p=q.p;p.x+=(.55+.5*Math.sin(T0*.4+q.r))*w*dt;p.y-=q.f*(k==='win'?1.2:.62)*dt;p.z+=Math.sin(T0*1.1+q.r*3)*dt*.45;if(p.y<.05){p.y=8;p.x=rn(-15,15)+h.x;p.z=rn(-14,10)+h.z}if(p.x-h.x>15)p.x-=30;else if(p.x-h.x<-15)p.x+=30;if(p.z-h.z>10)p.z-=24;else if(p.z-h.z<-14)p.z+=24;O.position.copy(p);O.rotation.set(T0*q.f*1.7+q.r,q.r,T0*q.f*2.1);O.scale.setScalar(k==='win'?q.s*.62:q.s);O.updateMatrix();lv.setMatrixAt(i,O.matrix)}lv.instanceMatrix.needsUpdate=true}
+ // balıq tullanır
+ ft-=dt;if(!fj&&ft<0){ft=rn(5,11);if(!inn&&sea.w<.4&&Math.hypot(h.x-POND.x,h.z-POND.z)<22){const a=rn(0,6.28),d=rn(1.2,2.8);fj={t:0,a:V(POND.x+Math.cos(a)*d,-.2,POND.z+Math.sin(a)*d),y:rn(0,6.28)};fish.visible=true;X.burst('drop',fj.a.clone().setY(0),7,{sp:2,up:2,z:.2})}}
+ if(fj){fj.t+=dt/.95;const t=fj.t,e=Math.min(1,t);fish.position.set(fj.a.x+Math.sin(fj.y)*e*2,-.3+Math.sin(e*Math.PI)*1.5,fj.a.z+Math.cos(fj.y)*e*2);fish.rotation.set(-Math.cos(e*Math.PI)*1.1,fj.y,0,'YXZ');if(t>=1){X.burst('drop',fish.position.clone().setY(0),8,{sp:2,up:2,z:.22});if(Math.hypot(h.x-POND.x,h.z-POND.z)<12&&!A.talking())A.splash();fish.visible=false;fj=null}}
+ const on=n>.04&&!inn;dec.visible=on&&L.length>0;hm.opacity=n*.34;for(const s of hs){s.visible=on&&Math.abs(s.position.x-h.x)<40;s.material.opacity=n*(.85+.05*Math.sin(T0*9+s.position.x))}});
+return X}

@@ -29,20 +29,21 @@ export const obs=[],obsIn=[];export const spots=[],PLOTS=[],APPLES=[];
 
 // ot və güllər oyunçunun ətrafında "sarınır": xəritə nə qədər böyük olsa da xərc sabitdir
 const PW=58,PD=48,wrap={uP:{value:new T.Vector2()},uM:{value:null}};
-function wrapMat(sway){const M=new T.MeshStandardMaterial({vertexColors:true,side:T.DoubleSide,roughness:1,...(sway>.1?{map:AS.texOf('grass'),alphaTest:.4}:{})});M.onBeforeCompile=s=>{Object.assign(s.uniforms,wrap,{uT:m.time,uW:m.wind,uS:m.sea});
- s.vertexShader='uniform vec2 uP;uniform sampler2D uM;uniform float uT,uW;uniform vec4 uS;vec2 wd;\n'+s.vertexShader.replace('#include <begin_vertex>',`#include <begin_vertex>
+export const treadAt={value:new T.Vector2(999,999)};
+function wrapMat(sway){const M=new T.MeshStandardMaterial({vertexColors:true,side:T.DoubleSide,roughness:1,...(sway>.1?{map:AS.texOf('grass'),alphaTest:.4}:{})});M.onBeforeCompile=s=>{Object.assign(s.uniforms,wrap,{uH:treadAt,uT:m.time,uW:m.wind,uS:m.sea});
+ s.vertexShader='uniform vec2 uP,uH;vec2 tr;uniform sampler2D uM;uniform float uT,uW;uniform vec4 uS;vec2 wd;\n'+s.vertexShader.replace('#include <begin_vertex>',`#include <begin_vertex>
   vec2 ib=instanceMatrix[3].xz,sz=vec2(${PW}.,${PD}.);wd=floor((uP-ib)/sz+.5)*sz;vec2 wp=ib+wd;
   vec4 mk=texture2D(uM,wp/${S}.+.5);vec2 q=abs(wp-uP)/(sz*.5);float ed=1.-smoothstep(.82,1.,max(q.x,q.y));
-  float den=mk.r*ed*${sway>.1?'(.62+.6*mk.g)':'smoothstep(.45,.62,mk.g)'};den*=${sway>.1?'(1.-uS.x*.93)':'max(0.,1.-uS.x-uS.y*.65)*(1.+uS.z*.25)'};transformed*=den;
+  vec2 hv=wp-uH;float hd=length(hv),pu=smoothstep(1.25,.25,hd);tr=hv/(hd+.01)*pu*position.y*.75;float den=mk.r*ed*${sway>.1?'(.62+.6*mk.g)':'smoothstep(.45,.62,mk.g)'};den*=${sway>.1?'(1.-uS.x*.93)':'max(0.,1.-uS.x-uS.y*.65)*(1.+uS.z*.25)'};transformed*=den;transformed.y*=1.-.5*pu;
   float sw=sin(uT*1.8+wp.x*.35+wp.y*.27)+.5*sin(uT*4.1+wp.x*.9);transformed.x+=sw*uW*position.y*${sway.toFixed(2)}*den;transformed.z+=sw*uW*position.y*${(sway*.5).toFixed(2)}*den;
   vColor.rgb*=${sway>.1?'mix(vec3(.82,.95,.7),vec3(1.12,1.04,.8),mk.b)':'vec3(1.)'};${sway>.1?'vColor.rgb=mix(vColor.rgb,vec3(.75,.5,.12)*(.4+vColor.g),uS.y*.55);vColor.rgb=mix(vColor.rgb,vec3(.86,.92,.98),uS.x*.8);':''}`)
- .replace('#include <project_vertex>','vec4 mvPosition=instanceMatrix*vec4(transformed,1.);mvPosition.xz+=wd;mvPosition=modelViewMatrix*mvPosition;gl_Position=projectionMatrix*mvPosition;')
- .replace('#include <worldpos_vertex>','#if defined(USE_ENVMAP)||defined(USE_SHADOWMAP)||NUM_SPOT_LIGHT_COORDS>0\nvec4 worldPosition=instanceMatrix*vec4(transformed,1.);worldPosition.xz+=wd;worldPosition=modelMatrix*worldPosition;\n#endif')};{const o=M.onBeforeCompile;if(sway>.1)M.onBeforeCompile=s=>{o(s);s.fragmentShader=s.fragmentShader.replace('#include <normal_fragment_begin>','#include <normal_fragment_begin>\nnormal=normalize(vNormal);')}}M.customProgramCacheKey=()=>'w'+sway;return M}
+ .replace('#include <project_vertex>','vec4 mvPosition=instanceMatrix*vec4(transformed,1.);mvPosition.xz+=wd+tr;mvPosition=modelViewMatrix*mvPosition;gl_Position=projectionMatrix*mvPosition;')
+ .replace('#include <worldpos_vertex>','#if defined(USE_ENVMAP)||defined(USE_SHADOWMAP)||NUM_SPOT_LIGHT_COORDS>0\nvec4 worldPosition=instanceMatrix*vec4(transformed,1.);worldPosition.xz+=wd+tr;worldPosition=modelMatrix*worldPosition;\n#endif')};{const o=M.onBeforeCompile;if(sway>.1)M.onBeforeCompile=s=>{o(s);s.fragmentShader=s.fragmentShader.replace('#include <normal_fragment_begin>','#include <normal_fragment_begin>\nnormal=normalize(vNormal);')}}M.customProgramCacheKey=()=>'w'+sway;return M}
 
 export function build(scene,q,R){
  const W={};const Z={};const z=k=>Z[k]??=new m.B();
  // hazır modellər: hüceyrə və faktura səhifəsi üzrə birləşir
- const ZA={},MX=new T.Matrix4(),QU=new T.Quaternion(),UP=new T.Vector3(0,1,0);const as=(k,n,x,zz,ry=0,s=1,y=0)=>{const g=AS.geo(n).clone();g.applyMatrix4(MX.compose(new T.Vector3(x,y,zz),QU.setFromAxisAngle(UP,ry),typeof s==='number'?new T.Vector3(s,s,s):new T.Vector3(...s)));(ZA[k+':'+AS.pageOf(n)]??=[]).push(g)};
+ const ZA={},MX=new T.Matrix4(),QU=new T.Quaternion(),UP=new T.Vector3(0,1,0);W.lamps=[];const as=(k,n,x,zz,ry=0,s=1,y=0)=>{if(n==='lamp')W.lamps.push([x,zz]);const g=AS.geo(n).clone();g.applyMatrix4(MX.compose(new T.Vector3(x,y,zz),QU.setFromAxisAngle(UP,ry),typeof s==='number'?new T.Vector3(s,s,s):new T.Vector3(...s)));(ZA[k+':'+AS.pageOf(n)]??=[]).push(g)};
  const put=(k,p,n,r,ry=0,s=1)=>{as(k,n,p.x,p.z,ry,s);if(r)obs.push({x:p.x,z:p.z,r})};
  // ---------- tikililər
  put('c',HOUSE,'house',4.3,.25);put('c',BARN,'barn',5.1,-.18);put('c',COOP,'coop',1.8);put('c',WELL,'well',1.3);put('s',MARKET,'stall',3);put('e',MILL,'mill',2);put('e',DAIRY,'dairy',3.6,-.1,.82);put('w',CLUB,'club',4.3,.2);put('s',HOME,'home',5.4,0,1.36);
