@@ -788,5 +788,75 @@
 29,
 "sh_heart",
 "Ürəyi tap!"
+],
+"530": [
+30,
+"map",
+"Hara gedək? Birini seç!"
+],
+"531": [
+30,
+"go_barn",
+"Gəl, anbara gedək!"
+],
+"532": [
+30,
+"go_kitchen",
+"Gəl, mətbəxə gedək!"
+],
+"533": [
+30,
+"go_home",
+"Gəl, evə gedək!"
+],
+"534": [
+30,
+"go_klub",
+"Gəl, oyun klubuna gedək!"
+],
+"535": [
+30,
+"go_race",
+"Gəl, yarış meydanına gedək!"
+],
+"536": [
+30,
+"go_order",
+"Gəl, sifariş lövhəsinə gedək!"
+],
+"537": [
+30,
+"go_coop",
+"Gəl, toyuqların yanına gedək!"
+],
+"538": [
+30,
+"go_pens",
+"Gəl, heyvanların yanına gedək!"
+],
+"539": [
+30,
+"go_field",
+"Gəl, tarlaya gedək!"
+],
+"540": [
+30,
+"go_pond",
+"Gəl, gölün yanına gedək!"
+],
+"541": [
+30,
+"go_forest",
+"Gəl, meşəyə gedək!"
+],
+"542": [
+30,
+"go_pitch",
+"Gəl, top meydançasına gedək!"
+],
+"543": [
+30,
+"go_party",
+"Gəl, bayram meydanına gedək!"
 ]
 }

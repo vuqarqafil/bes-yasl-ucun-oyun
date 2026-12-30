@@ -105,3 +105,6 @@ P.update(P11)
 P12={"les":"Dərs vaxtıdır! Gəl, oyun klubuna gedək!","les1":"Gəl, dərsə başlayaq!","les2":"Dərs bitdi! Sən çox ağıllısan, Ravin!","think":"Gəl, düşünək! Birini seç!","q_find":"Bu hərfi tap!","q_odd":"Hansı artıqdır? Onu tap!","q_pat":"Sonra nə gəlir?","q_more":"Harada çoxdur?","q_less":"Harada azdır?","q_miss":"Hansı rəqəm çatmır?","q_size":"Kiçikdən böyüyə düz!","minus":"Çıxaq!","q_rest":"Neçə dənə qaldı?","q_left":"Soldakına toxun!","q_right":"Sağdakına toxun!",
 "sh_circle":"Dairəni tap!","sh_square":"Kvadratı tap!","sh_tri":"Üçbucağı tap!","sh_rect":"Düzbucaqlını tap!","sh_star":"Ulduzu tap!","sh_heart":"Ürəyi tap!"}
 P.update(P12)
+# 13.1: xəritə
+P13={"map":"Hara gedək? Birini seç!","go_barn":"Gəl, anbara gedək!","go_kitchen":"Gəl, mətbəxə gedək!","go_home":"Gəl, evə gedək!","go_klub":"Gəl, oyun klubuna gedək!","go_race":"Gəl, yarış meydanına gedək!","go_order":"Gəl, sifariş lövhəsinə gedək!","go_coop":"Gəl, toyuqların yanına gedək!","go_pens":"Gəl, heyvanların yanına gedək!","go_field":"Gəl, tarlaya gedək!","go_pond":"Gəl, gölün yanına gedək!","go_forest":"Gəl, meşəyə gedək!","go_pitch":"Gəl, top meydançasına gedək!","go_party":"Gəl, bayram meydanına gedək!"}
+P.update(P13)
