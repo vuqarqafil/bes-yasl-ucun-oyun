@@ -2,7 +2,7 @@ import * as T from 'three';
 import {mergeGeometries,mergeVertices} from 'three/addons/utils/BufferGeometryUtils.js';
 import {RoundedBoxGeometry} from 'three/addons/geometries/RoundedBoxGeometry.js';
 
-import {time,wind,cut,sea,mat} from './mat.js';import * as AS from './assets.js';export {time,wind,cut,sea,mat};
+import {time,wind,cut,sea,fine,mat} from './mat.js';import * as AS from './assets.js';export {time,wind,cut,sea,fine,mat};
 export const M=mat(),MSway=mat({},.022,'tree'),MPine=mat({},.012,'pine'),MCrop=mat({},.07,'crop'),MBush=mat({},.022,'bush'),MW=mat({},0,'w'),MGrass=mat({side:T.DoubleSide,roughness:1},.16),MShiny=mat({roughness:.28});
 
 const tmp=new T.Color(),tmp2=new T.Color();

@@ -858,5 +858,215 @@
 30,
 "go_party",
 "Gəl, bayram meydanına gedək!"
+],
+"544": [
+31,
+"tale",
+"Nağıl vaxtıdır! Gəl, evə gedək!"
+],
+"545": [
+31,
+"tale0",
+"Hansı nağılı danışaq? Birini seç!"
+],
+"546": [
+31,
+"tale_q",
+"Gör, yadında qalıb?"
+],
+"547": [
+31,
+"tale_end",
+"Nağıl bitdi! Afərin, Ravin!"
+],
+"548": [
+31,
+"ls_map",
+"Dərs yolu! Növbəti dərsi seç!"
+],
+"549": [
+31,
+"ls_done",
+"Dərsi keçdin! Yeni dərs açıldı!"
+],
+"550": [
+31,
+"ls_lock",
+"Bu dərs hələ bağlıdır. Əvvəlkini keç!"
+],
+"551": [
+31,
+"ls_star",
+"Üç ulduz! Heç səhv etmədin!"
+],
+"552": [
+31,
+"q_num",
+"Bu rəqəmi tap!"
+],
+"553": [
+31,
+"q_low",
+"Kiçik hərfini tap!"
+],
+"554": [
+31,
+"q_colr",
+"Bu rəngi tap!"
+],
+"555": [
+31,
+"q_sylc",
+"Bu sözdə neçə heca var?"
+],
+"556": [
+31,
+"q_baby",
+"Onun balasını tap!"
+],
+"557": [
+31,
+"q_eat",
+"O, nə yeyir?"
+],
+"558": [
+31,
+"q_wat",
+"Kim suda yaşayır?"
+],
+"559": [
+31,
+"q_for",
+"Kim meşədə yaşayır?"
+],
+"560": [
+31,
+"q_farm",
+"Kim fermada yaşayır?"
+],
+"561": [
+31,
+"q_big",
+"Ən böyüyü tap!"
+],
+"562": [
+31,
+"q_small",
+"Ən balacanı tap!"
+],
+"563": [
+31,
+"q_long",
+"Ən uzunu tap!"
+],
+"564": [
+31,
+"q_short",
+"Ən qısanı tap!"
+],
+"565": [
+31,
+"q_look",
+"Yaxşı bax və yadda saxla!"
+],
+"566": [
+31,
+"q_gone",
+"Nə yoxa çıxdı?"
+],
+"567": [
+31,
+"q_rep",
+"Bax və təkrar et!"
+],
+"568": [
+31,
+"q_next",
+"Bundan sonra hansı rəqəm gəlir?"
+],
+"569": [
+31,
+"q_prev",
+"Bundan əvvəl hansı rəqəm gəlir?"
+],
+"570": [
+31,
+"q_win",
+"Qışı tap!"
+],
+"571": [
+31,
+"q_spr",
+"Yazı tap!"
+],
+"572": [
+31,
+"q_sum",
+"Yayı tap!"
+],
+"573": [
+31,
+"q_aut",
+"Payızı tap!"
+],
+"574": [
+31,
+"q_same",
+"Eynisini tap!"
+],
+"575": [
+31,
+"q_hap",
+"Kim sevinir?"
+],
+"576": [
+31,
+"q_sad",
+"Kim kədərlidir?"
+],
+"577": [
+31,
+"q_ang",
+"Kim qəzəblidir?"
+],
+"578": [
+31,
+"q_scr",
+"Kim qorxub?"
+],
+"579": [
+31,
+"q_go",
+"Yolu hansı işıqda keçmək olar?"
+],
+"580": [
+31,
+"q_stop",
+"Hansı işıqda dayanmaq lazımdır?"
+],
+"581": [
+31,
+"q_fru",
+"Meyvəni tap!"
+],
+"582": [
+31,
+"q_veg",
+"Tərəvəzi tap!"
+],
+"583": [
+31,
+"q_hvy",
+"Hansı daha ağırdır?"
+],
+"584": [
+31,
+"q_lgt",
+"Hansı daha yüngüldür?"
+],
+"585": [
+31,
+"q_read",
+"Sözü oxu və şəklini tap!"
 ]
 }
