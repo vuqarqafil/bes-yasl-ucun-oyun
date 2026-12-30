@@ -2,7 +2,7 @@ plugins { id "com.android.application" version "8.7.3" }
 android {
     namespace "az.ravin.ferma"
     compileSdk 35
-    defaultConfig { applicationId "az.ravin.ferma"; minSdk 26; targetSdk 34; versionCode 18; versionName "13.1" }
+    defaultConfig { applicationId "az.ravin.ferma"; minSdk 26; targetSdk 34; versionCode 19; versionName "13.2" }
     compileOptions { sourceCompatibility JavaVersion.VERSION_17; targetCompatibility JavaVersion.VERSION_17 }
     // Yeniləmə köhnənin üstünə yazılsın deyə həmişə eyni açar
     // Açar və şifrəsi repozitoriyada saxlanmır: kök qovluqda ravin.keystore və imza.properties (storePassword, keyPassword) olmalıdır
